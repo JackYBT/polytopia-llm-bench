@@ -1,0 +1,6 @@
+label,model,condition,status,wins,losses,scored,model_incompletes
+Astra,openai/gpt-6-astra,A,final,11,1,12,0
+Sol,openai/gpt-6.1-sol,A,final,9,3,12,0
+Fable,anthropic/claude-fable-5.2,A,final,4,8,12,0
+Neon,google/gemini-4-neon,A,final,10,2,12,0
+Kimi,moonshotai/kimi-k3.1-pro,A,partial_closed_quota,0,8,8,0

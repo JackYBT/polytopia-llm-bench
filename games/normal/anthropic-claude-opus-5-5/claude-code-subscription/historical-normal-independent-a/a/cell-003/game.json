@@ -1,0 +1,257 @@
+{
+ "seed": 832424136413095383,
+ "size": 14,
+ "tribes": [
+  "Bardur",
+  "Bardur"
+ ],
+ "initial_config": {
+  "seed": 832424136413095383,
+  "size": 14,
+  "tribes": [
+   "Bardur",
+   "Bardur"
+  ],
+  "preset": "Waterworld",
+  "mode": "Might",
+  "handicap": [
+   1,
+   1
+  ],
+  "bot_difficulty": 1,
+  "rules": {
+   "win_by_capital": true,
+   "win_by_extermination": false
+  },
+  "max_turns": 99
+ },
+ "result": {
+  "over": true,
+  "truncated": false,
+  "winner": 2,
+  "scores": [
+   5875,
+   21050
+  ],
+  "seats": [
+   1,
+   2
+  ],
+  "turn": 76,
+  "current_player": 2,
+  "capital_owners": [
+   {
+    "original_player": 1,
+    "owner": 2
+   },
+   {
+    "original_player": 2,
+    "owner": 2
+   }
+  ],
+  "city_counts": [
+   {
+    "player": 1,
+    "cities": 0
+   },
+   {
+    "player": 2,
+    "cities": 4
+   }
+  ]
+ },
+ "winner_seat": 1,
+ "reason": "model_capital_lost",
+ "failure": null,
+ "rated": true,
+ "seats": [
+  {
+   "accounting": {
+    "calls": 81,
+    "prompt_tokens": 8218412,
+    "completion_tokens": 90842,
+    "reasoning_tokens": null,
+    "reasoning_unknown_calls": 81,
+    "cached_tokens": 7497201,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 0,
+    "reasoning_split_status": "unreported_for_some_calls",
+    "cost_upper_bound": "0",
+    "cost_status": "exact",
+    "total_tokens": 8309254
+   },
+   "stats": {
+    "tools": 65,
+    "rejections": 3,
+    "turns": 77,
+    "actions": 203,
+    "budget_exhaustions": 16,
+    "infrastructure_timeouts": 0,
+    "ceiling_retries": 0,
+    "request_latency_seconds": [
+     8.108910541050136,
+     5.7798212906345725,
+     8.756653459277004,
+     5.5789124998264015,
+     6.936434166971594,
+     10.478730874601752,
+     6.423603457864374,
+     7.696791542228311,
+     9.193634582683444,
+     11.387776833027601,
+     10.334122042171657,
+     10.306949167046696,
+     6.39987187506631,
+     10.299425666686147,
+     9.282843166030943,
+     6.06156058376655,
+     12.045472292229533,
+     14.747367207892239,
+     11.10259574977681,
+     20.653157209046185,
+     20.399009000044316,
+     11.168191333301365,
+     15.800518459174782,
+     24.551146250218153,
+     12.096182416193187,
+     25.24173420900479,
+     8.472213916946203,
+     33.02397795813158,
+     31.574706708081067,
+     27.423073791898787,
+     25.715339375194162,
+     24.25406370824203,
+     21.567255542147905,
+     12.768110333010554,
+     23.35468624997884,
+     27.57414137478918,
+     29.146950332913548,
+     19.260273249819875,
+     17.020290082786232,
+     18.178736708126962,
+     16.750376374926418,
+     11.35665970807895,
+     27.056837709154934,
+     11.01244508381933,
+     19.77007829165086,
+     24.328070291318,
+     14.33732808381319,
+     12.380240874830633,
+     16.168947209138423,
+     13.347122624982148,
+     17.81490799970925,
+     10.221260541118681,
+     13.53150908369571,
+     49.021752999629825,
+     14.07644012523815,
+     19.2903660829179,
+     5.891893958672881,
+     9.886043666861951,
+     5.971483375411481,
+     11.022548917215317,
+     6.346643750090152,
+     4.690826749894768,
+     8.847510040737689,
+     11.880596916656941,
+     7.26491670915857,
+     14.081798915751278,
+     6.159240042325109,
+     11.45127149997279,
+     9.794607458170503,
+     5.965787124820054,
+     5.2072958326898515,
+     12.347101541236043,
+     6.86464404175058,
+     15.325100041925907,
+     7.477579209022224,
+     44.15497983293608,
+     22.687534084077924,
+     46.86789445905015,
+     52.40135879209265,
+     25.05486079212278,
+     32.40232208324596,
+     5.89824558282271
+    ],
+    "transport_attempts": 82,
+    "transport_failures": 0,
+    "model_requests": 81,
+    "mandatory_requests": 0,
+    "forfeit_turns": 16
+   },
+   "transcript_chain": "1515fb7038e0146e9dac128d303583f32a00df4213bfbd7264f687d19c566d02"
+  },
+  {
+   "accounting": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "reasoning_unknown_calls": 0,
+    "cached_tokens": 0,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 0,
+    "reasoning_split_status": "reported",
+    "cost_upper_bound": "0",
+    "cost_status": "exact",
+    "total_tokens": 0
+   },
+   "stats": {
+    "turns": 77,
+    "actions": 1141,
+    "rejections": 0,
+    "tools": 0,
+    "budget_exhaustions": 0
+   },
+   "transcript_chain": "4a83b8c4a319d65d6afb1fda8ec73d0749d11060cb5f1a7da2c5dfa591259183"
+  }
+ ],
+ "opponent": "Normal (replica)",
+ "model_seat": 0,
+ "model_won": false,
+ "rounds_until_capital_falls": 77,
+ "preset": "Waterworld",
+ "diplomacy": "on",
+ "confirmed_cost_usd": "0",
+ "game_clock": {
+  "wall_seconds": 1305.2213448751718,
+  "infrastructure_pause_seconds": 0.000954912044107914,
+  "active_seconds": 1305.2203899631277,
+  "active_limit_seconds": 14400
+ },
+ "pending_cost_upper_bound_usd": "0",
+ "cost_usd": "0",
+ "cost_status": "exact",
+ "protocol": "batched-v4",
+ "post_game_accounting": {
+  "calls": 82,
+  "prompt_tokens": 8317926,
+  "completion_tokens": 90906,
+  "reasoning_tokens": null,
+  "reasoning_unknown_calls": 82,
+  "cached_tokens": 7590891,
+  "failed_calls": 0,
+  "unknown_cost_requests": 0,
+  "unreserved_failed_requests": 0,
+  "cost": "0",
+  "pending_cost": "0",
+  "reported_reasoning_tokens": 0,
+  "reasoning_split_status": "unreported_for_some_calls",
+  "cost_upper_bound": "0",
+  "cost_status": "exact",
+  "total_tokens": 8408832
+ },
+ "source_game_sha256": "19d2601d346b7aa8bedcca73787504d9ff5af5fa94d3ebee126a177aa8782532",
+ "published_redactions": [
+  "Removed wallet, billing-attempt, cache-qualification and referee-location fields.",
+  "Removed per-seat billing attempts, which hold provider request identifiers.",
+  "Local paths removed and account labels neutralized in any remaining text."
+ ]
+}

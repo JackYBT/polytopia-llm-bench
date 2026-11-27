@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.build/
+*.so
+*.dylib
+.env
+.env.*
+auth.json
+cookies*
+*.key
+*.pem

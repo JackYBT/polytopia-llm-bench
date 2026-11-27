@@ -1,0 +1,259 @@
+{
+ "seed": 879189212382399856,
+ "size": 14,
+ "tribes": [
+  "Bardur",
+  "Bardur"
+ ],
+ "initial_config": {
+  "seed": 879189212382399856,
+  "size": 14,
+  "tribes": [
+   "Bardur",
+   "Bardur"
+  ],
+  "preset": "Continents",
+  "mode": "Might",
+  "handicap": [
+   1,
+   1
+  ],
+  "bot_difficulty": 1,
+  "rules": {
+   "win_by_capital": true,
+   "win_by_extermination": false
+  },
+  "max_turns": 99
+ },
+ "result": {
+  "over": true,
+  "truncated": false,
+  "winner": 2,
+  "scores": [
+   7135,
+   7855
+  ],
+  "seats": [
+   1,
+   2
+  ],
+  "turn": 33,
+  "current_player": 2,
+  "capital_owners": [
+   {
+    "original_player": 1,
+    "owner": 2
+   },
+   {
+    "original_player": 2,
+    "owner": 2
+   }
+  ],
+  "city_counts": [
+   {
+    "player": 1,
+    "cities": 5
+   },
+   {
+    "player": 2,
+    "cities": 6
+   }
+  ]
+ },
+ "winner_seat": 1,
+ "reason": "model_capital_lost",
+ "failure": null,
+ "rated": true,
+ "seats": [
+  {
+   "accounting": {
+    "calls": 83,
+    "prompt_tokens": 5524497,
+    "completion_tokens": 271449,
+    "reasoning_tokens": 240920,
+    "reasoning_unknown_calls": 0,
+    "cached_tokens": 4590464,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "3.451345069",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 240920,
+    "reasoning_split_status": "reported",
+    "cost_upper_bound": "3.451345069",
+    "cost_status": "exact",
+    "total_tokens": 5795946
+   },
+   "stats": {
+    "tools": 74,
+    "rejections": 15,
+    "turns": 34,
+    "actions": 344,
+    "budget_exhaustions": 10,
+    "infrastructure_timeouts": 0,
+    "ceiling_retries": 0,
+    "request_latency_seconds": [
+     49.74214170873165,
+     38.45679845800623,
+     37.94196237483993,
+     34.95022104214877,
+     48.28816520795226,
+     42.96773370867595,
+     63.348670040722936,
+     52.23777220910415,
+     30.811851332895458,
+     12.853617082815617,
+     24.39856741577387,
+     60.39774108398706,
+     7.629979957826436,
+     47.098276333883405,
+     46.012917375192046,
+     40.00176858296618,
+     122.44575125025585,
+     61.74280062504113,
+     25.42358654178679,
+     48.18130116676912,
+     33.01237070886418,
+     51.88151037506759,
+     30.470211416017264,
+     11.31915199989453,
+     27.88426349963993,
+     39.67563399998471,
+     19.51492358278483,
+     11.526478833053261,
+     57.48102479195222,
+     56.70096924994141,
+     69.31828450039029,
+     12.574001375120133,
+     44.82956270780414,
+     70.44358537485823,
+     76.82750683277845,
+     55.45414866693318,
+     24.431148167233914,
+     95.35902195889503,
+     13.51123374979943,
+     100.49859395902604,
+     10.640572041273117,
+     36.19269479205832,
+     58.16379979066551,
+     6.84421950019896,
+     23.816827958915383,
+     50.21498612500727,
+     63.07490441715345,
+     28.93425595900044,
+     23.009819875005633,
+     66.13641958264634,
+     52.18111445941031,
+     28.330911832861602,
+     38.61469145817682,
+     40.03040050016716,
+     78.22394345793873,
+     39.274752374738455,
+     41.321022499818355,
+     86.16260929172859,
+     48.608696416951716,
+     47.36213483288884,
+     46.12979458319023,
+     16.96746850013733,
+     10.705853667110205,
+     82.90975937480107,
+     45.34174491697922,
+     26.520854958798736,
+     43.29187237517908,
+     50.80102637503296,
+     10.598378458060324,
+     65.72058075014502,
+     92.95156608335674,
+     15.389541666023433,
+     115.95493670878932,
+     51.437952290754765,
+     52.651634332723916,
+     123.40085716731846,
+     110.77374037494883,
+     8.418682666961104,
+     20.334876500070095,
+     90.57175295893103,
+     71.08381970832124,
+     12.305804166942835,
+     99.40038066729903,
+     10.302904166746885
+    ],
+    "transport_attempts": 84,
+    "transport_failures": 0,
+    "model_requests": 83,
+    "mandatory_requests": 2,
+    "forfeit_turns": 9
+   },
+   "transcript_chain": "9d766db87aa28068dfcc1f98ee6909efa398370fdbfd8f96cc80beec99c96c63"
+  },
+  {
+   "accounting": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "reasoning_unknown_calls": 0,
+    "cached_tokens": 0,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 0,
+    "reasoning_split_status": "reported",
+    "cost_upper_bound": "0",
+    "cost_status": "exact",
+    "total_tokens": 0
+   },
+   "stats": {
+    "turns": 34,
+    "actions": 604,
+    "rejections": 0,
+    "tools": 0,
+    "budget_exhaustions": 0
+   },
+   "transcript_chain": "04c78e341fa1383afb30abba7eb07e8ed60cdd219918f4920cc1fd8817b85e10"
+  }
+ ],
+ "opponent": "Normal (replica)",
+ "model_seat": 0,
+ "model_won": false,
+ "rounds_until_capital_falls": 34,
+ "preset": "Continents",
+ "diplomacy": "on",
+ "confirmed_cost_usd": "3.451345069",
+ "game_clock": {
+  "wall_seconds": 4035.0470466250554,
+  "infrastructure_pause_seconds": 221.01882198359817,
+  "active_seconds": 3814.028224641457,
+  "active_limit_seconds": 14400
+ },
+ "pending_cost_upper_bound_usd": "0",
+ "cost_usd": "3.451345069",
+ "cost_status": "exact",
+ "protocol": "batched-v4",
+ "post_game_accounting": {
+  "calls": 84,
+  "prompt_tokens": 5584592,
+  "completion_tokens": 271666,
+  "reasoning_tokens": 241123,
+  "reasoning_unknown_calls": 0,
+  "cached_tokens": 4646784,
+  "failed_calls": 0,
+  "unknown_cost_requests": 0,
+  "unreserved_failed_requests": 0,
+  "cost": "3.464347344",
+  "pending_cost": "0",
+  "reported_reasoning_tokens": 241123,
+  "reasoning_split_status": "reported",
+  "cost_upper_bound": "3.464347344",
+  "cost_status": "exact",
+  "total_tokens": 5856258
+ },
+ "source_game_sha256": "8c4892c96412edd83bce110049003dcdce6c1b44d4731c50de639a0bcd208f9b",
+ "published_redactions": [
+  "Removed wallet, billing-attempt, cache-qualification and referee-location fields.",
+  "Removed per-seat billing attempts, which hold provider request identifiers.",
+  "Local paths removed and account labels neutralized in any remaining text."
+ ]
+}

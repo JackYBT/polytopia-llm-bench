@@ -1,0 +1,21 @@
+# V2 Python worker only. Model API is called by the separate host broker.
+services:
+  python:
+    image: polytopia-bench-direct:qualified
+    user: '10001:10001'
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 32
+    cpus: 1
+    mem_limit: 512m
+    memswap_limit: 512m
+    ulimits:
+      cpu: {soft: 3, hard: 3}
+      fsize: {soft: 65536, hard: 65536}
+      nofile: {soft: 64, hard: 64}
+    tmpfs:
+      - /work:uid=10001,gid=10001,size=16m,noexec,nosuid
+      - /tmp:uid=10001,gid=10001,size=16m,noexec,nosuid
+    stdin_open: true

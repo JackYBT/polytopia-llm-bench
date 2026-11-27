@@ -1,0 +1,268 @@
+{
+ "seed": 954050086140256569,
+ "size": 16,
+ "tribes": [
+  "Bardur",
+  "Bardur"
+ ],
+ "initial_config": {
+  "seed": 954050086140256569,
+  "size": 16,
+  "tribes": [
+   "Bardur",
+   "Bardur"
+  ],
+  "preset": "Waterworld",
+  "mode": "Might",
+  "handicap": [
+   1,
+   1
+  ],
+  "bot_difficulty": 1,
+  "rules": {
+   "win_by_capital": true,
+   "win_by_extermination": false
+  },
+  "max_turns": 99
+ },
+ "result": {
+  "over": true,
+  "truncated": false,
+  "winner": 2,
+  "scores": [
+   4765,
+   12125
+  ],
+  "seats": [
+   1,
+   2
+  ],
+  "turn": 43,
+  "current_player": 2,
+  "capital_owners": [
+   {
+    "original_player": 2,
+    "owner": 2
+   },
+   {
+    "original_player": 1,
+    "owner": 2
+   }
+  ],
+  "city_counts": [
+   {
+    "player": 1,
+    "cities": 0
+   },
+   {
+    "player": 2,
+    "cities": 6
+   }
+  ]
+ },
+ "winner_seat": 1,
+ "reason": "model_capital_lost",
+ "failure": null,
+ "rated": true,
+ "seats": [
+  {
+   "accounting": {
+    "calls": 92,
+    "prompt_tokens": 6110602,
+    "completion_tokens": 849301,
+    "reasoning_tokens": 827672,
+    "reasoning_unknown_calls": 0,
+    "cached_tokens": 5492224,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0.618813972",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 827672,
+    "reasoning_split_status": "reported",
+    "cost_upper_bound": "0.618813972",
+    "cost_status": "exact",
+    "total_tokens": 6959903
+   },
+   "stats": {
+    "tools": 96,
+    "rejections": 11,
+    "turns": 44,
+    "actions": 277,
+    "budget_exhaustions": 0,
+    "infrastructure_timeouts": 0,
+    "ceiling_retries": 0,
+    "request_latency_seconds": [
+     4.028481249697506,
+     28.111790291033685,
+     6.756105458363891,
+     21.271545791998506,
+     20.66545741679147,
+     73.48276729090139,
+     18.875731917098165,
+     39.6394857079722,
+     8.905877792276442,
+     15.966894041746855,
+     60.16597058298066,
+     40.52916875015944,
+     14.536244957707822,
+     26.501553415786475,
+     7.677628499921411,
+     81.35784929199144,
+     105.70488383388147,
+     38.92008433304727,
+     64.07016041735187,
+     11.766171500086784,
+     89.35889691719785,
+     63.77546695806086,
+     22.625652667135,
+     63.46241708332673,
+     61.16920620761812,
+     44.01262858416885,
+     83.81642433395609,
+     32.48550712503493,
+     78.62522679194808,
+     6.446546250022948,
+     73.62133820774034,
+     75.81571662519127,
+     119.9441436668858,
+     170.58817241713405,
+     95.4913002080284,
+     67.96862516691908,
+     6.692243875004351,
+     35.426797499880195,
+     28.256597334053367,
+     49.062290334142745,
+     6.728488333057612,
+     81.02206758409739,
+     126.69690337497741,
+     7.194167416077107,
+     85.49833758408204,
+     80.29308720771223,
+     62.579967208672315,
+     145.80445329099894,
+     70.34893812518567,
+     100.96581587474793,
+     6.574090333189815,
+     80.50579450000077,
+     189.98159416671842,
+     76.48250854201615,
+     74.42412929236889,
+     7.859376958105713,
+     55.02455679187551,
+     31.506712292321026,
+     136.74504137504846,
+     146.85564691573381,
+     18.27304937504232,
+     32.461001709103584,
+     59.93149087484926,
+     42.812642332632095,
+     76.4886593753472,
+     27.484328957740217,
+     125.03045658301562,
+     37.87695545796305,
+     130.50742816692218,
+     151.0876509998925,
+     87.29342837492004,
+     64.83847954077646,
+     159.29263295792043,
+     69.85636745905504,
+     16.794334624893963,
+     46.69953145785257,
+     37.2951599159278,
+     9.188756207935512,
+     138.62919100001454,
+     198.27339770877734,
+     51.31890220940113,
+     34.59726829081774,
+     68.75061774998903,
+     26.207146999891847,
+     39.818425375036895,
+     29.778717583976686,
+     50.489423083141446,
+     102.27889874996617,
+     97.52480987505987,
+     35.27582654217258,
+     36.05360666709021,
+     41.599866500124335,
+     10.609825334046036
+    ],
+    "transport_attempts": 93,
+    "transport_failures": 0,
+    "model_requests": 92,
+    "mandatory_requests": 3,
+    "forfeit_turns": 0
+   },
+   "transcript_chain": "8d93d0b8b950a287493e5b482a0af38fac2cc61ffd0a9122f764eeb1d81b2cd9"
+  },
+  {
+   "accounting": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "reasoning_unknown_calls": 0,
+    "cached_tokens": 0,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 0,
+    "reasoning_split_status": "reported",
+    "cost_upper_bound": "0",
+    "cost_status": "exact",
+    "total_tokens": 0
+   },
+   "stats": {
+    "turns": 44,
+    "actions": 587,
+    "rejections": 0,
+    "tools": 0,
+    "budget_exhaustions": 0
+   },
+   "transcript_chain": "a16a7dfecbafe39a7a6600ee234b54859b31f052632fd6a6598075167f382fb7"
+  }
+ ],
+ "opponent": "Normal (replica)",
+ "model_seat": 0,
+ "model_won": false,
+ "rounds_until_capital_falls": 44,
+ "preset": "Waterworld",
+ "diplomacy": "on",
+ "confirmed_cost_usd": "0.618813972",
+ "game_clock": {
+  "wall_seconds": 5815.674879083876,
+  "infrastructure_pause_seconds": 0.0004249946214258671,
+  "active_seconds": 5815.674454089254,
+  "active_limit_seconds": 14400
+ },
+ "pending_cost_upper_bound_usd": "0",
+ "cost_usd": "0.618813972",
+ "cost_status": "exact",
+ "protocol": "batched-v4",
+ "post_game_accounting": {
+  "calls": 93,
+  "prompt_tokens": 6172977,
+  "completion_tokens": 850289,
+  "reasoning_tokens": 828192,
+  "reasoning_unknown_calls": 0,
+  "cached_tokens": 5551232,
+  "failed_calls": 0,
+  "unknown_cost_requests": 0,
+  "unreserved_failed_requests": 0,
+  "cost": "0.620088846",
+  "pending_cost": "0",
+  "reported_reasoning_tokens": 828192,
+  "reasoning_split_status": "reported",
+  "cost_upper_bound": "0.620088846",
+  "cost_status": "exact",
+  "total_tokens": 7023266
+ },
+ "source_game_sha256": "79534e510d45bb3e9eb34219ff303ca931ac18298d789335c332e4c5644e48cd",
+ "published_redactions": [
+  "Removed wallet, billing-attempt, cache-qualification and referee-location fields.",
+  "Removed per-seat billing attempts, which hold provider request identifiers.",
+  "Local paths removed and account labels neutralized in any remaining text."
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "schema": "polytopia-llm-bench-provenance-1",
+ "harness": {
+  "source": "polyzero-bench (private)",
+  "commit": "879d3b8acb24a8f866816b29df50454e5bb1f715",
+  "bench_tree_matches_frozen_protocol_snapshot": true,
+  "files": [
+   {
+    "path": "bench/__init__.py",
+    "source_sha256": "5a9fef3f12b27423f0a41b6db6a9484912efb0747226b445e061986fc6605b94",
+    "published_sha256": "5a9fef3f12b27423f0a41b6db6a9484912efb0747226b445e061986fc6605b94",
+    "edited": false
+   },
+   {
+    "path": "bench/adaptive.py",
+    "source_sha256": "9aa02a77825760091be28c0da3079ae6c0bda0bac7b60cc203e3da6c00df71ef",
+    "published_sha256": "9aa02a77825760091be28c0da3079ae6c0bda0bac7b60cc203e3da6c00df71ef",
+    "edited": false
+   },
+   {
+    "path": "bench/agy_cli.py",
+    "source_sha256": "68b7b1a004a42077d3f44a2bd6dd462876f9612b5ee3b7e678327fe2f279eebc",
+    "published_sha256": "8bae7d4d9d4f59fe6afa9bba122b7947da238bdf1a389b2d3b6966bc2da0ac60",
+    "edited": true
+   },
+   {
+    "path": "bench/agy_fence.py",
+    "source_sha256": "b6d397236e425a5f5e40938df0524081dc9501605303732b9ac043c55b96f531",
+    "published_sha256": "b6d397236e425a5f5e40938df0524081dc9501605303732b9ac043c55b96f531",
+    "edited": false
+   },
+   {
+    "path": "bench/agy_mcp_bridge.py",
+    "source_sha256": "ce9ba6c63f49990a48407c1e47cbd979c6d1038fe5ec8c03dcdcb36a93068118",
+    "published_sha256": "ce9ba6c63f49990a48407c1e47cbd979c6d1038fe5ec8c03dcdcb36a93068118",
+    "edited": false
+   },
+   {
+    "path": "bench/anchors.py",
+    "source_sha256": "8367763bf7db146d3520865eaa0ae190af0f46e5171d6e5456dd879a71f801e1",
+    "published_sha256": "8367763bf7db146d3520865eaa0ae190af0f46e5171d6e5456dd879a71f801e1",
+    "edited": false
+   },
+   {
+    "path": "bench/batch_wave.py",
+    "source_sha256": "44906ec6e0f2108a5ee00d55231f193ed4754db92ff3cdf041d9b2313e6b7da9",
+    "published_sha256": "44906ec6e0f2108a5ee00d55231f193ed4754db92ff3cdf041d9b2313e6b7da9",
+    "edited": false
+   },
+   {
+    "path": "bench/batched.py",
+    "source_sha256": "64a292f3de001cf0853e767cce6cac912b07dc227500a1f801b6e8a44b333ca3",
+    "published_sha256": "64a292f3de001cf0853e767cce6cac912b07dc227500a1f801b6e8a44b333ca3",
+    "edited": false
+   },
+   {
+    "path": "bench/budget.py",
+    "source_sha256": "649c53697b6b6dff541f732458b1caa6415e651d7432008d92e22d8414fc1539",
+    "published_sha256": "649c53697b6b6dff541f732458b1caa6415e651d7432008d92e22d8414fc1539",
+    "edited": false
+   },
+   {
+    "path": "bench/cache_policy.py",
+    "source_sha256": "0be70404a5f48cf6dc2dcaae77da866cc79b39bc00ca07c629e13e2b7a729c29",
+    "published_sha256": "0be70404a5f48cf6dc2dcaae77da866cc79b39bc00ca07c629e13e2b7a729c29",
+    "edited": false
+   },
+   {
+    "path": "bench/campaign.py",
+    "source_sha256": "6565a07f5e5697bb1ff48a4d8743103e5539a8d236659e05d7e7f076fe0561fb",
+    "published_sha256": "6565a07f5e5697bb1ff48a4d8743103e5539a8d236659e05d7e7f076fe0561fb",
+    "edited": false
+   },
+   {
+    "path": "bench/claude_code.py",
+    "source_sha256": "a6d1ec7e4403dd2fdc89f578abcd6e188cb297c89188d439cc82dbdcf4cb71ae",
+    "published_sha256": "c5492dad82687c92df2cd91aac94fd7ce58782c0c9c54fee4dc31b7ef5b33c9f",
+    "edited": true
+   },
+   {
+    "path": "bench/claude_mcp.py",
+    "source_sha256": "04595d4b3bce80c3cdc818d1f0b6fd382277c5a0a2854a5d66d70340584f6add",
+    "published_sha256": "2e68bfec5a1ce4f36e82bf3dac442ee2b800a67b990fc026ca4c599bd93bda28",
+    "edited": true
+   },
+   {
+    "path": "bench/cli.py",
+    "source_sha256": "27bc26622d8072e76aab25e19255536a5a89889b8052088bdb4128408fb7fbe6",
+    "published_sha256": "27bc26622d8072e76aab25e19255536a5a89889b8052088bdb4128408fb7fbe6",
+    "edited": false
+   },
+   {
+    "path": "bench/codex_app.py",
+    "source_sha256": "1d5650fad97addd48eb1b3b7fc2fd1cf4822db1e7cbd92704f44e2bce51f2b62",
+    "published_sha256": "eaae0220f25215962560b19eed0b58e7bf2e423f06c0a6badb85c5a30919d122",
+    "edited": true
+   },
+   {
+    "path": "bench/codex_retry.py",
+    "source_sha256": "6faed39410e1277dbde058e5c831e09f82c6a0e737922ab5cda04eb93760eea6",
+    "published_sha256": "6faed39410e1277dbde058e5c831e09f82c6a0e737922ab5cda04eb93760eea6",
+    "edited": false
+   },
+   {
+    "path": "bench/committed_replay.py",
+    "source_sha256": "9aab3faf7bd7e3391954d493e1b8586ad7c3c46cd177934888a3f262a2a011f4",
+    "published_sha256": "1295992e03a953fa7ec16ef50cb8de8dbb54b19328807b45f3132375b6779e15",
+    "edited": true
+   },
+   {
+    "path": "bench/compact.py",
+    "source_sha256": "61ba5bff542e5f83d4a8701e49b000921c34a603c082bd35d5e4e8a2c4998648",
+    "published_sha256": "61ba5bff542e5f83d4a8701e49b000921c34a603c082bd35d5e4e8a2c4998648",
+    "edited": false
+   },
+   {
+    "path": "bench/direct.py",
+    "source_sha256": "81bac07e8de2a791f433c906fbb2d3bcff331a3fc9dce0eb244a02a1de2538db",
+    "published_sha256": "81bac07e8de2a791f433c906fbb2d3bcff331a3fc9dce0eb244a02a1de2538db",
+    "edited": false
+   },
+   {
+    "path": "bench/engine.py",
+    "source_sha256": "0ae06d97d9589047d155eacbe01caaccdec2c2a1d83a83b684bc529750a0e7ec",
+    "published_sha256": "fa87cbda80bc37132bb2ebebcba0b5e09bcae1d7deec26599bce77f53746fde6",
+    "edited": true
+   },
+   {
+    "path": "bench/errors.py",
+    "source_sha256": "8e0818d54ed6684abf22add2a52dbc4a049cea05ec6d839a556c3997a9c51e43",
+    "published_sha256": "8e0818d54ed6684abf22add2a52dbc4a049cea05ec6d839a556c3997a9c51e43",
+    "edited": false
+   },
+   {
+    "path": "bench/extendable.py",
+    "source_sha256": "fd3d497270df544753aec6924d2d1e27bbf1c634cd1adbd06a2b55e007d553b5",
+    "published_sha256": "ccf62926e4b7772dcac88fb9e5253c9f25ac8226845c79143e5fc1a00a6c3eaa",
+    "edited": true
+   },
+   {
+    "path": "bench/fake_anthropic.py",
+    "source_sha256": "29c7845fd6825e5c5d45f9fa50e9fa2c7a20375b397f86a148d42dc8d6d77da6",
+    "published_sha256": "29c7845fd6825e5c5d45f9fa50e9fa2c7a20375b397f86a148d42dc8d6d77da6",
+    "edited": false
+   },
+   {
+    "path": "bench/fake_batched.py",
+    "source_sha256": "e5453f1ebfd41ca4ee94062dc2de1c0d39973970cd148b94b99b34395fa7afce",
+    "published_sha256": "e5453f1ebfd41ca4ee94062dc2de1c0d39973970cd148b94b99b34395fa7afce",
+    "edited": false
+   },
+   {
+    "path": "bench/fake_llm.py",
+    "source_sha256": "79437f10710cf92b5d96aa879146189a5421a626f323d5ca16324a7da6f86058",
+    "published_sha256": "79437f10710cf92b5d96aa879146189a5421a626f323d5ca16324a7da6f86058",
+    "edited": false
+   },
+   {
+    "path": "bench/fake_responses.py",
+    "source_sha256": "e5365aa81d402a357ff8ddf9bb226e27708dce11d6c280914b82cfd323633772",
+    "published_sha256": "e5365aa81d402a357ff8ddf9bb226e27708dce11d6c280914b82cfd323633772",
+    "edited": false
+   },
+   {
+    "path": "bench/fake_track2.py",
+    "source_sha256": "d1521c1bcba72af23f1b736778f85af396c1913eed356c9825a446eab6995310",
+    "published_sha256": "d1521c1bcba72af23f1b736778f85af396c1913eed356c9825a446eab6995310",
+    "edited": false
+   },
+   {
+    "path": "bench/full_cache.py",
+    "source_sha256": "7b116e94b458e6e5f567ae5779c687e8b3b1d21ae927c9dd0dfd53bc4a70630c",
+    "published_sha256": "7b116e94b458e6e5f567ae5779c687e8b3b1d21ae927c9dd0dfd53bc4a70630c",
+    "edited": false
+   },
+   {
+    "path": "bench/full_horizon.py",
+    "source_sha256": "b8fc2686cba4294f2e2b7ac1e90ebe372cc2516df64319a3b8e97b0949060d39",
+    "published_sha256": "b8fc2686cba4294f2e2b7ac1e90ebe372cc2516df64319a3b8e97b0949060d39",
+    "edited": false
+   },
+   {
+    "path": "bench/full_run.py",
+    "source_sha256": "926f5e678b5f9839fcc92cbe8a58d773a5aa415b8f6ac8bdbba68810093ec68e",
+    "published_sha256": "6b9a70260706e5d996a02e34e04c254c76a6f257655274195ef5b7aa24eba870",
+    "edited": true
+   },
+   {
+    "path": "bench/full_transports.py",
+    "source_sha256": "ca5bd8d77d9b5872b7d24a758edc74a5fc2c019c2456aa25cbce7930b3eea4bc",
+    "published_sha256": "ca5bd8d77d9b5872b7d24a758edc74a5fc2c019c2456aa25cbce7930b3eea4bc",
+    "edited": false
+   },
+   {
+    "path": "bench/funding.py",
+    "source_sha256": "f59cb84ed84869160b5b884e6340ac1602055233e9b7171d4c819e56b653816e",
+    "published_sha256": "f59cb84ed84869160b5b884e6340ac1602055233e9b7171d4c819e56b653816e",
+    "edited": false
+   },
+   {
+    "path": "bench/game_runner.py",
+    "source_sha256": "ed746fb1edec5e2ff9f33cf029b18b31cebc7b554086777a94eabfb97fbe7eda",
+    "published_sha256": "ed746fb1edec5e2ff9f33cf029b18b31cebc7b554086777a94eabfb97fbe7eda",
+    "edited": false
+   },
+   {
+    "path": "bench/gate_evidence.py",
+    "source_sha256": "8107511e8da4165cff36c077350502f29ec8f2b3db29b1d6dfa795c5197cc756",
+    "published_sha256": "8107511e8da4165cff36c077350502f29ec8f2b3db29b1d6dfa795c5197cc756",
+    "edited": false
+   },
+   {
+    "path": "bench/grok_cli.py",
+    "source_sha256": "d76a558c1e78663c1147002666bdf45c99aba9aa3681097d0c70371af1620a52",
+    "published_sha256": "9356b1c33d722d28c6114c93ec5e726bd2d4a24ae8d7420a0f5e318ac2990c50",
+    "edited": true
+   },
+   {
+    "path": "bench/grok_diagnostics.py",
+    "source_sha256": "d557f832a1a7afe89bc8b3b2c0b586d5c29be68ef784615b29d7cb0e3b3dbd43",
+    "published_sha256": "c5c004cb4fc75c4af6673bd33180d70a93e393680c23aa6968e561af3dabb765",
+    "edited": true
+   },
+   {
+    "path": "bench/grok_tool_fence.py",
+    "source_sha256": "6aa9796eb470f0c3afa3b814c59fe715bd6646a3c402110916260b7f855090dc",
+    "published_sha256": "6aa9796eb470f0c3afa3b814c59fe715bd6646a3c402110916260b7f855090dc",
+    "edited": false
+   },
+   {
+    "path": "bench/kimi_code.py",
+    "source_sha256": "04f28631eade46a0dc452c8552ad19e13f3ee9aa25df9891fbb905a54feeddea",
+    "published_sha256": "5429558734774cbf779db3eca653631f9c540d5f1078ec0470d6fa3a72e44c77",
+    "edited": true
+   },
+   {
+    "path": "bench/lenient_decode.py",
+    "source_sha256": "1648e4b81c4166274da4fd01030d8e320cdbd400ddd2069aa0220a5b182b6abb",
+    "published_sha256": "28f9f7f4a683d2f6b11eed13799ae510b1454fdabb42866e19d7236d05814480",
+    "edited": true
+   },
+   {
+    "path": "bench/modal_referee.py",
+    "source_sha256": "b2f8235c815efda2dabb11a3c2f090b8da876106e0658dd6ede9655f5cb07b17",
+    "published_sha256": "e0f1b2ce5058d38bf71639ff6e2412366a9a870c005a9643e6858a667789e08c",
+    "edited": true
+   },
+   {
+    "path": "bench/modal_tool.py",
+    "source_sha256": "849ad3cce8e61628f05c1c9665f4e70325572adb7545271f6e89852365a70d68",
+    "published_sha256": "849ad3cce8e61628f05c1c9665f4e70325572adb7545271f6e89852365a70d68",
+    "edited": false
+   },
+   {
+    "path": "bench/observation_window.py",
+    "source_sha256": "aa0814a8bf99396fc3c156e2c55e663d755b8dc8c17baab5d3de367bf4ac78d1",
+    "published_sha256": "aa0814a8bf99396fc3c156e2c55e663d755b8dc8c17baab5d3de367bf4ac78d1",
+    "edited": false
+   },
+   {
+    "path": "bench/openai_credit.py",
+    "source_sha256": "4ad7327676ed2a3461d0223984f16bc20e975c220b3d78abbfe11269a315a382",
+    "published_sha256": "2e37b4623208fd490351e3f3dc0ab5540849cb94bdaed784d03213599c881a31",
+    "edited": true
+   },
+   {
+    "path": "bench/openai_native.py",
+    "source_sha256": "a265753fef40ce79257445eb29c02ebfd7df0cc490c3c05ec2fe5828f26b2e23",
+    "published_sha256": "a265753fef40ce79257445eb29c02ebfd7df0cc490c3c05ec2fe5828f26b2e23",
+    "edited": false
+   },
+   {
+    "path": "bench/openai_worker.py",
+    "source_sha256": "454a25ba61824db53044f5299c8aa9d6c2ecc5db7309e6e80e0a1055f723be14",
+    "published_sha256": "454a25ba61824db53044f5299c8aa9d6c2ecc5db7309e6e80e0a1055f723be14",
+    "edited": false
+   },
+   {
+    "path": "bench/openrouter.py",
+    "source_sha256": "1fea66dcfee50886137d51ee8ee503903db5283cc70031af88144c5c5d1e29f5",
+    "published_sha256": "1fea66dcfee50886137d51ee8ee503903db5283cc70031af88144c5c5d1e29f5",
+    "edited": false
+   },
+   {
+    "path": "bench/openrouter_worker.py",
+    "source_sha256": "bde1ce504b06cd4a5eb00dbb46f4260121305e5edf9b8ed2a3106629bbb81a84",
+    "published_sha256": "bde1ce504b06cd4a5eb00dbb46f4260121305e5edf9b8ed2a3106629bbb81a84",
+    "edited": false
+   },
+   {
+    "path": "bench/pilot_runtime.py",
+    "source_sha256": "3a05ccc4878dd79fa5be3be10f290627a21207898170a4dbe4280f1ac76a43a5",
+    "published_sha256": "3a05ccc4878dd79fa5be3be10f290627a21207898170a4dbe4280f1ac76a43a5",
+    "edited": false
+   },
+   {
+    "path": "bench/process_bot.py",
+    "source_sha256": "44b2c014d8fd9331ab88b6f7729375b75912581b97913ebe3f2e5277585888d7",
+    "published_sha256": "44b2c014d8fd9331ab88b6f7729375b75912581b97913ebe3f2e5277585888d7",
+    "edited": false
+   },
+   {
+    "path": "bench/publication.py",
+    "source_sha256": "bfb9ba038ad828ff4b8e7243a41dcdf861c1db62053997a76152cd4fe419ea17",
+    "published_sha256": "4e7b78be407b69c7dbbdde814773d03511ca6367ddc25b6b5e14f706577d85d4",
+    "edited": true
+   },
+   {
+    "path": "bench/python_tool.py",
+    "source_sha256": "374aedb1d95420f6a7af32547876476f7983eb63916d54ba9cdf1ff972d84a9a",
+    "published_sha256": "bde1935ec85499bac858f15aa5e959358304103adc8fdc360a535b4fafe9d44f",
+    "edited": true
+   },
+   {
+    "path": "bench/qualification.py",
+    "source_sha256": "c3e0789d2b935d8e0a517a9ca3affc251cfc5b4af02ea0a87ebe5015b073e9ca",
+    "published_sha256": "c3e0789d2b935d8e0a517a9ca3affc251cfc5b4af02ea0a87ebe5015b073e9ca",
+    "edited": false
+   },
+   {
+    "path": "bench/ratings.py",
+    "source_sha256": "586caeb4b6d8d1e33a65c6c31f7dc1d589ab67ba770bafc62a2e91e7ab2d8c91",
+    "published_sha256": "586caeb4b6d8d1e33a65c6c31f7dc1d589ab67ba770bafc62a2e91e7ab2d8c91",
+    "edited": false
+   },
+   {
+    "path": "bench/referee.py",
+    "source_sha256": "4df54d3fa63e4c18e896fcd928ca848b7b865f3de3ccd13adc5ca187a48ae27d",
+    "published_sha256": "4df54d3fa63e4c18e896fcd928ca848b7b865f3de3ccd13adc5ca187a48ae27d",
+    "edited": false
+   },
+   {
+    "path": "bench/scaffold.py",
+    "source_sha256": "fb01b3522caf08075e976b53626b6f90999b5e4513400ca4427435146739910f",
+    "published_sha256": "fb01b3522caf08075e976b53626b6f90999b5e4513400ca4427435146739910f",
+    "edited": false
+   },
+   {
+    "path": "bench/series_store.py",
+    "source_sha256": "dbf6a002da8993f6218e38b84d919ad84c3bbc9b1a482da1232ddf0c24b3a7ef",
+    "published_sha256": "dbf6a002da8993f6218e38b84d919ad84c3bbc9b1a482da1232ddf0c24b3a7ef",
+    "edited": false
+   },
+   {
+    "path": "bench/setup_clock.py",
+    "source_sha256": "ae45c1f16f50e5c5fdf308c5ae43e286dfd506779461206f81b8e0827738abaf",
+    "published_sha256": "8551fbcc7cdfbfc57a6c0e11af516e425c29eae07ef7026be56a8d94bc88067f",
+    "edited": true
+   },
+   {
+    "path": "bench/smoke.py",
+    "source_sha256": "63c613456bb1c74cd2cdfbd30c1f8273bdddff5d3c1d941e6544a4a2b48a87ec",
+    "published_sha256": "a6822fbe4b6ce7788c706d03efa84227e5a17ce5e895a74dc6c620aa8960b2b3",
+    "edited": true
+   },
+   {
+    "path": "bench/smoke_runtime.py",
+    "source_sha256": "ff5f76085f2a11f5d58b7162362477e1e8ef7bb022b99214a35b590dd02d45b5",
+    "published_sha256": "ff5f76085f2a11f5d58b7162362477e1e8ef7bb022b99214a35b590dd02d45b5",
+    "edited": false
+   },
+   {
+    "path": "bench/subscription.py",
+    "source_sha256": "c5935551f818baa13035540a4524f96acd0af5c9ad89ac7f6c8f459e7d26c91f",
+    "published_sha256": "c5935551f818baa13035540a4524f96acd0af5c9ad89ac7f6c8f459e7d26c91f",
+    "edited": false
+   },
+   {
+    "path": "bench/supervisor.py",
+    "source_sha256": "51cfef467e866fff7cdc74e7c620eedd0f0600dbd7752cba9d89f266fc741c87",
+    "published_sha256": "51cfef467e866fff7cdc74e7c620eedd0f0600dbd7752cba9d89f266fc741c87",
+    "edited": false
+   },
+   {
+    "path": "bench/tool_results.py",
+    "source_sha256": "eaa83f4dca64f92a5a43be1b0b79f30e2bc1ac672b3ae48f276a9daa34c8d779",
+    "published_sha256": "eaa83f4dca64f92a5a43be1b0b79f30e2bc1ac672b3ae48f276a9daa34c8d779",
+    "edited": false
+   },
+   {
+    "path": "bench/track2.py",
+    "source_sha256": "7cd7653e737cb84be7064ed3b2e6ff9cd93a2e0a9f48b298211addc9a8e2db4d",
+    "published_sha256": "e0b075b0941f96c5d15d7256dc7c0d4895a0e414416af56d5cfe6c11342bf6a4",
+    "edited": true
+   },
+   {
+    "path": "bench/track2_runtime.py",
+    "source_sha256": "23d7afb088898216bbdb1731d911ccabb7236be16860b35b6a64e91ee805f60c",
+    "published_sha256": "23d7afb088898216bbdb1731d911ccabb7236be16860b35b6a64e91ee805f60c",
+    "edited": false
+   },
+   {
+    "path": "bench/v6.py",
+    "source_sha256": "30a3f9f0431bbadc799c0e9fd8f3534199d9799e19e28182ad2c88aac94f13df",
+    "published_sha256": "01432bb54f120794a7d49f23e93774d8d4a5359a219bccd2d07f4f11e17132a7",
+    "edited": true
+   },
+   {
+    "path": "bench/v6_prompt.py",
+    "source_sha256": "a7c74e310c0b5f73520dcb81262cd8e3e9511158e76e961bfcfb9c3fcf5ad197",
+    "published_sha256": "623b4f5dff5fb301a959b3d64f530cb1fdd4f1491c26ee0d9fe2fd35286e0084",
+    "edited": true
+   },
+   {
+    "path": "bench/v6_transport.py",
+    "source_sha256": "c436e665b5e91919790103665bd34f6ec099c28a254228fc320dc7a9d40767ae",
+    "published_sha256": "c436e665b5e91919790103665bd34f6ec099c28a254228fc320dc7a9d40767ae",
+    "edited": false
+   },
+   {
+    "path": "bench/vendor.py",
+    "source_sha256": "cf246271776d3685e9797a2f6b14b6ac30015760c75ebe91f960b8fa57cfe23b",
+    "published_sha256": "cf246271776d3685e9797a2f6b14b6ac30015760c75ebe91f960b8fa57cfe23b",
+    "edited": false
+   },
+   {
+    "path": "bench/view_tools.py",
+    "source_sha256": "25068b83f026ecb76b613da4afed2181d8f2853ce5ec6c2bdea20ed6679fa05a",
+    "published_sha256": "25068b83f026ecb76b613da4afed2181d8f2853ce5ec6c2bdea20ed6679fa05a",
+    "edited": false
+   },
+   {
+    "path": "bench/wallet_sqlite.py",
+    "source_sha256": "531c3827b8cd9f30b8f081dc132512d4d025589072a3da093de766a516f4f0fb",
+    "published_sha256": "531c3827b8cd9f30b8f081dc132512d4d025589072a3da093de766a516f4f0fb",
+    "edited": false
+   },
+   {
+    "path": "sandbox/Dockerfile",
+    "source_sha256": "c2f42e2dbafa7df9f0bd7ac34eeff09d37f156c895f16d346fea4ed7176cb862",
+    "published_sha256": "c2f42e2dbafa7df9f0bd7ac34eeff09d37f156c895f16d346fea4ed7176cb862",
+    "edited": false
+   },
+   {
+    "path": "sandbox/compose.yaml",
+    "source_sha256": "c1ce4ad5855bf448f4035a1ebbdd01c85806cc63c2463b8f5726ad8efa566f4d",
+    "published_sha256": "c1ce4ad5855bf448f4035a1ebbdd01c85806cc63c2463b8f5726ad8efa566f4d",
+    "edited": false
+   },
+   {
+    "path": "sandbox/engine_cli.py",
+    "source_sha256": "e9cc07eaa05557f8830e04366391bff4ba29ad59174a9eaba4f8f0adbe479892",
+    "published_sha256": "e9cc07eaa05557f8830e04366391bff4ba29ad59174a9eaba4f8f0adbe479892",
+    "edited": false
+   },
+   {
+    "path": "sandbox/limited_worker.py",
+    "source_sha256": "a8b15cd19472c6f44a3e8453da733b2ede24a583ee034efbf3ce08246f41a49a",
+    "published_sha256": "a8b15cd19472c6f44a3e8453da733b2ede24a583ee034efbf3ce08246f41a49a",
+    "edited": false
+   },
+   {
+    "path": "sandbox/random_bot.py",
+    "source_sha256": "89597225e4317cbf144fa6991dd1292749c6374b4d984a59d5619d55bd8ee0bc",
+    "published_sha256": "89597225e4317cbf144fa6991dd1292749c6374b4d984a59d5619d55bd8ee0bc",
+    "edited": false
+   },
+   {
+    "path": "sandbox/squid.conf",
+    "source_sha256": "9ed097923055df0fc828e30a7b48e343476ae461a52976eecefb6b20fc90fdb9",
+    "published_sha256": "9ed097923055df0fc828e30a7b48e343476ae461a52976eecefb6b20fc90fdb9",
+    "edited": false
+   },
+   {
+    "path": "sandbox/view_worker.py",
+    "source_sha256": "a59eee2fdd37a94e0610ed0121156cf43cb121bcb0f9255638be0841e9c6b90f",
+    "published_sha256": "a59eee2fdd37a94e0610ed0121156cf43cb121bcb0f9255638be0841e9c6b90f",
+    "edited": false
+   },
+   {
+    "path": "tests/test_batch_wave.py",
+    "source_sha256": "800e40933ee4b6161ff1e3fa6aa0dd2334ca4b5f5eafbe67f6f038fc2e0b1cc8",
+    "published_sha256": "800e40933ee4b6161ff1e3fa6aa0dd2334ca4b5f5eafbe67f6f038fc2e0b1cc8",
+    "edited": false
+   },
+   {
+    "path": "tests/test_claude_bare_names.py",
+    "source_sha256": "2bf7c4bca89a75a259470cb77bd8622f4006e562fb2292c617233b523a59623a",
+    "published_sha256": "2bf7c4bca89a75a259470cb77bd8622f4006e562fb2292c617233b523a59623a",
+    "edited": false
+   },
+   {
+    "path": "tests/test_compute_bound.py",
+    "source_sha256": "85d5e32bb484fd3fa0579f40391888f44384667837cf3cd075d04d6f742b8234",
+    "published_sha256": "85d5e32bb484fd3fa0579f40391888f44384667837cf3cd075d04d6f742b8234",
+    "edited": false
+   },
+   {
+    "path": "tests/test_funding.py",
+    "source_sha256": "3cce65594fd93afc928ce68b84eacb18de659723acf66204c2111e0ad6eaeebd",
+    "published_sha256": "3cce65594fd93afc928ce68b84eacb18de659723acf66204c2111e0ad6eaeebd",
+    "edited": false
+   },
+   {
+    "path": "tests/test_grok_quota_scope.py",
+    "source_sha256": "d09bd4d581b2a26878af776cd2cbd378c5cd34609cb51d1c95253655407d0ed7",
+    "published_sha256": "d09bd4d581b2a26878af776cd2cbd378c5cd34609cb51d1c95253655407d0ed7",
+    "edited": false
+   },
+   {
+    "path": "tests/test_grok_stream_timing.py",
+    "source_sha256": "87e74b0fc45503330e39608fcee1a676b033f77286a700d2b1d5574cecf16041",
+    "published_sha256": "87e74b0fc45503330e39608fcee1a676b033f77286a700d2b1d5574cecf16041",
+    "edited": false
+   },
+   {
+    "path": "tests/test_observation_window.py",
+    "source_sha256": "1c1e55aa5aab33f1df2caa0de0582ffa2a950442fe8140288f7c17e8cffbda11",
+    "published_sha256": "1c1e55aa5aab33f1df2caa0de0582ffa2a950442fe8140288f7c17e8cffbda11",
+    "edited": false
+   },
+   {
+    "path": "tests/test_setup_clock.py",
+    "source_sha256": "eeec8eb2c9f1f005ecebce95b84a128b57662c78aa61fc1e9c5c7254f8a5ada8",
+    "published_sha256": "eeec8eb2c9f1f005ecebce95b84a128b57662c78aa61fc1e9c5c7254f8a5ada8",
+    "edited": false
+   },
+   {
+    "path": "tests/test_v6_transport.py",
+    "source_sha256": "f1887d2c3b7a53fed9ec699adec2f16254541bdd357e4ab90e476dba1103f120",
+    "published_sha256": "f1887d2c3b7a53fed9ec699adec2f16254541bdd357e4ab90e476dba1103f120",
+    "edited": false
+   },
+   {
+    "path": "tools/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "edited": false
+   },
+   {
+    "path": "tools/api_lanes.py",
+    "source_sha256": "ef66b65d46d4129f78bb6397192f55d5d1f919b37ddb273219255b6ea2ae1ccf",
+    "published_sha256": "ef66b65d46d4129f78bb6397192f55d5d1f919b37ddb273219255b6ea2ae1ccf",
+    "edited": false
+   },
+   {
+    "path": "tools/cell_timeout.py",
+    "source_sha256": "2fd22abb7c791de034d63756fbf3036028ed14aab8e80215e64f6423dd7e31f4",
+    "published_sha256": "2fd22abb7c791de034d63756fbf3036028ed14aab8e80215e64f6423dd7e31f4",
+    "edited": false
+   },
+   {
+    "path": "tools/compute_allowance.py",
+    "source_sha256": "a839b90b778c74660aab9906d8b5b9eae075659cfa1e77acba2409f273730641",
+    "published_sha256": "cfe263eefa7173b6b0e2b0b2cb47818d9f2a197d5a857b58a99b6385ed0febb9",
+    "edited": true
+   },
+   {
+    "path": "tools/grok_d4.py",
+    "source_sha256": "46beae1122ab6567723ec4ad9cfeebe1841b07016a48e7ef9390cdef304a1ff7",
+    "published_sha256": "24f266ba6376e4c9449ea3f1abc7dd229ff1dc37067d9bc9c911540deef2032d",
+    "edited": true
+   },
+   {
+    "path": "tools/model_partition.py",
+    "source_sha256": "4da2e8d868d854e76e9c1f5631f659db6a2ea8594f597dc617de193083c0131a",
+    "published_sha256": "4da2e8d868d854e76e9c1f5631f659db6a2ea8594f597dc617de193083c0131a",
+    "edited": false
+   },
+   {
+    "path": "tools/provider_failure.py",
+    "source_sha256": "d1b5e5da41f611ae95be8692bd2c37de4506e5a6d3d7478a39fa0e691739aa8c",
+    "published_sha256": "a1b5e0a79059d23d924f78a8aff6e330e26861dd652917d15eb8af411841e75f",
+    "edited": true
+   }
+  ]
+ },
+ "protocol_doc": {
+  "source": "tools/rules-intro.md at the harness commit",
+  "source_sha256": "b9621775ea099d664ab0d69be2f95505311bbb1790229c441f1e67ab7bd18c3b",
+  "published_sha256": "c7f63bd982dabbdc0252d033522d5714d5fe51ba7bcfd9a7620563f1b1a35309",
+  "transform": "Kept the protocol and observation sections only. Removed the engine and game-data introduction, the mechanics sections and one host sentence."
+ },
+ "games": {
+  "count": 707,
+  "normal": 651,
+  "crazy": 56,
+  "dropped_game_keys": [
+   "cache_qualification",
+   "post_game_billing_attempts",
+   "post_game_wallet",
+   "referee_cash_reservation_usd",
+   "referee_location",
+   "shared_budget"
+  ],
+  "dropped_seat_keys": [
+   "billing_attempts"
+  ],
+  "public_log": "verbatim copy",
+  "excluded_files": [
+   "seat0.jsonl",
+   "seat1.jsonl"
+  ]
+ },
+ "results": [
+  {
+   "published": "results/normal-frozen-20261126.json",
+   "source_name": "FINAL-FOR-POST-20261126.json",
+   "source_sha256": "4bc6223824e08976259488d9e72fe503c71ae4eb5cc77e3157b6caa176a0faf9",
+   "published_sha256": "740dd178bc16fdab16728d883688276d34daf8f643c32d73cc82c6218994cf4c",
+   "transform": "Local game paths remapped to games/ paths; other local paths dropped; external-bot name and account labels reworded. Scores, costs and rates unchanged."
+  },
+  {
+   "published": "results/crazy-frozen-20261126.json",
+   "source_name": "CRAZY-SERIES-SUMMARY-20261126.json",
+   "source_sha256": "e13f994a69cb3b804cc57462f6609d8abe4fdd71d93e83f03eb7c1ba294ecd79",
+   "published_sha256": "a46773b81a14dfab43909cb8ecb3b2e9041f71dcd4788ea9fb8c3536fd0afc45",
+   "transform": "Local game paths remapped to games/ paths; other local paths dropped; external-bot name and account labels reworded. Scores, costs and rates unchanged."
+  }
+ ],
+ "charts": {
+  "source": "audited X post v2 page chart images",
+  "source_page_sha256": "7f03a887cf0fff19661e7a9323a551de45c8857fcfba51b39f64e49fbca41154",
+  "files": [
+   {
+    "path": "charts/polytopia-llm-leaderboard-final.png",
+    "alt": "Final wins and losses for 15 LLMs against our replica of Polytopia's Normal AI, by setup, with totals, win rates, incompletes and all-in API cost per game",
+    "sha256": "bf99a70c0e590a1f64f00c4609fd9188e1889fed46dbd8b1269d1eca2fb1fce9"
+   },
+   {
+    "path": "charts/polytopia-llm-speed-final.png",
+    "alt": "Median rounds to capture the Normal AI capital in setups A, B and B-prime: Neon 17, Astra 21, Sol 23, Fable 26",
+    "sha256": "2378dd7c04647ad0fbe0927e9ff1c48a3484daa6c4b2bd44e056663de0385311"
+   },
+   {
+    "path": "charts/polytopia-llm-crazy-final.png",
+    "alt": "Wins out of 12 against our replica of Polytopia's Crazy AI: GPT-6 Astra 11-1, Gemini 4 Neon 10-2, GPT-6.1 Sol 9-3, Claude Fable 5.2 4-8, Kimi K3.1 Pro 0-8 with 4 maps unscored at quota",
+    "sha256": "2cda25f545525c5b8774e2aa3206803e0097f81ec480afd7cb0176cfc8b538aa"
+   }
+  ]
+ }
+}

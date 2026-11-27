@@ -1,0 +1,201 @@
+{
+ "seed": 1001978733374481451,
+ "size": 14,
+ "tribes": [
+  "Bardur",
+  "Bardur"
+ ],
+ "initial_config": {
+  "seed": 1001978733374481451,
+  "size": 14,
+  "tribes": [
+   "Bardur",
+   "Bardur"
+  ],
+  "preset": "Dryland",
+  "mode": "Might",
+  "handicap": [
+   1,
+   1
+  ],
+  "bot_difficulty": 1,
+  "rules": {
+   "win_by_capital": true,
+   "win_by_extermination": false
+  },
+  "max_turns": 99
+ },
+ "result": {
+  "over": true,
+  "truncated": false,
+  "winner": 1,
+  "scores": [
+   4220,
+   2665
+  ],
+  "seats": [
+   1,
+   2
+  ],
+  "turn": 17,
+  "current_player": 1,
+  "capital_owners": [
+   {
+    "original_player": 1,
+    "owner": 1
+   },
+   {
+    "original_player": 2,
+    "owner": 1
+   }
+  ],
+  "city_counts": [
+   {
+    "player": 1,
+    "cities": 6
+   },
+   {
+    "player": 2,
+    "cities": 2
+   }
+  ]
+ },
+ "winner_seat": 0,
+ "reason": "captured_crazy_capital",
+ "failure": null,
+ "rated": true,
+ "seats": [
+  {
+   "accounting": {
+    "calls": 25,
+    "prompt_tokens": 2553079,
+    "completion_tokens": 21565,
+    "reasoning_tokens": null,
+    "reasoning_unknown_calls": 25,
+    "cached_tokens": 2342200,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 0,
+    "reasoning_split_status": "unreported_for_some_calls",
+    "cost_upper_bound": "0",
+    "cost_status": "exact",
+    "total_tokens": 2574644
+   },
+   "stats": {
+    "tools": 25,
+    "rejections": 5,
+    "turns": 18,
+    "actions": 124,
+    "budget_exhaustions": 0,
+    "infrastructure_timeouts": 0,
+    "ceiling_retries": 0,
+    "request_latency_seconds": [
+     5.6083790003322065,
+     7.9657201250083745,
+     10.060584666673094,
+     7.434718917123973,
+     7.995109208393842,
+     9.279159124940634,
+     7.2325578751042485,
+     12.743267292156816,
+     13.451907000038773,
+     8.057287707924843,
+     7.751601500436664,
+     16.182534167077392,
+     8.29139562509954,
+     13.372533957939595,
+     5.651115042157471,
+     11.724038125015795,
+     7.474327249918133,
+     16.279210042208433,
+     22.982250541914254,
+     27.96780279232189,
+     30.208598332945257,
+     12.046085541136563,
+     21.10813337471336,
+     27.01750708417967,
+     7.34561708336696,
+     9.248668583109975
+    ],
+    "transport_attempts": 26,
+    "transport_failures": 0,
+    "model_requests": 25,
+    "mandatory_requests": 0,
+    "forfeit_turns": 0
+   },
+   "transcript_chain": "304d3714e93f0495df06d7ef7fecbc61d4a97752d5584c497ef32dc47f3d3a88"
+  },
+  {
+   "accounting": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "reasoning_unknown_calls": 0,
+    "cached_tokens": 0,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 0,
+    "reasoning_split_status": "reported",
+    "cost_upper_bound": "0",
+    "cost_status": "exact",
+    "total_tokens": 0
+   },
+   "stats": {
+    "turns": 17,
+    "actions": 132,
+    "rejections": 0,
+    "tools": 0,
+    "budget_exhaustions": 0
+   },
+   "transcript_chain": "79ebbb36d71b8209626ad42de369a423e8228f78413b57249ef40b5dda74b82d"
+  }
+ ],
+ "opponent": "Normal (replica)",
+ "model_seat": 0,
+ "model_won": true,
+ "rounds_until_capital_falls": 18,
+ "preset": "Dryland",
+ "diplomacy": "on",
+ "confirmed_cost_usd": "0",
+ "game_clock": {
+  "wall_seconds": 337.66943637514487,
+  "infrastructure_pause_seconds": 35.253715003374964,
+  "active_seconds": 302.4157213717699,
+  "active_limit_seconds": 14400
+ },
+ "pending_cost_upper_bound_usd": "0",
+ "cost_usd": "0",
+ "cost_status": "exact",
+ "protocol": "batched-v4",
+ "post_game_accounting": {
+  "calls": 26,
+  "prompt_tokens": 2652058,
+  "completion_tokens": 21711,
+  "reasoning_tokens": null,
+  "reasoning_unknown_calls": 26,
+  "cached_tokens": 2435888,
+  "failed_calls": 0,
+  "unknown_cost_requests": 0,
+  "unreserved_failed_requests": 0,
+  "cost": "0",
+  "pending_cost": "0",
+  "reported_reasoning_tokens": 0,
+  "reasoning_split_status": "unreported_for_some_calls",
+  "cost_upper_bound": "0",
+  "cost_status": "exact",
+  "total_tokens": 2673769
+ },
+ "source_game_sha256": "2a2b552e7a5c7b659e2e85499d1fd49fc22079ea252597efb19f3b4434441f86",
+ "published_redactions": [
+  "Removed wallet, billing-attempt, cache-qualification and referee-location fields.",
+  "Removed per-seat billing attempts, which hold provider request identifiers.",
+  "Local paths removed and account labels neutralized in any remaining text."
+ ]
+}

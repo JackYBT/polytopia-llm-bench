@@ -1,0 +1,3 @@
+# Runtime dependencies imported by bench/ beyond the Python 3.12 standard library.
+modal
+numpy

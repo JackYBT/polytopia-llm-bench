@@ -1,0 +1,180 @@
+{
+ "seed": 688036160509339167,
+ "size": 16,
+ "tribes": [
+  "Bardur",
+  "Bardur"
+ ],
+ "initial_config": {
+  "seed": 688036160509339167,
+  "size": 16,
+  "tribes": [
+   "Bardur",
+   "Bardur"
+  ],
+  "preset": "Archipelago",
+  "mode": "Might",
+  "handicap": [
+   1,
+   1
+  ],
+  "bot_difficulty": 1,
+  "rules": {
+   "win_by_capital": true,
+   "win_by_extermination": false
+  },
+  "max_turns": 99
+ },
+ "result": {
+  "over": true,
+  "truncated": false,
+  "winner": 2,
+  "scores": [
+   6430,
+   10760
+  ],
+  "seats": [
+   1,
+   2
+  ],
+  "turn": 48,
+  "current_player": 2,
+  "capital_owners": [
+   {
+    "original_player": 1,
+    "owner": 2
+   },
+   {
+    "original_player": 2,
+    "owner": 2
+   }
+  ],
+  "city_counts": [
+   {
+    "player": 1,
+    "cities": 3
+   },
+   {
+    "player": 2,
+    "cities": 14
+   }
+  ]
+ },
+ "winner_seat": 1,
+ "reason": "model_capital_lost",
+ "failure": null,
+ "rated": true,
+ "seats": [
+  {
+   "accounting": {
+    "calls": 102,
+    "prompt_tokens": 6920389,
+    "completion_tokens": 336734,
+    "reasoning_tokens": null,
+    "reasoning_unknown_calls": 102,
+    "cached_tokens": 5711565,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 0,
+    "reasoning_split_status": "unreported_for_some_calls",
+    "cost_upper_bound": "0",
+    "cost_status": "exact",
+    "total_tokens": 7257123
+   },
+   "stats": {
+    "tools": 99,
+    "rejections": 17,
+    "turns": 49,
+    "actions": 545,
+    "budget_exhaustions": 6,
+    "infrastructure_timeouts": 0,
+    "ceiling_retries": 0,
+    "request_latency_seconds": [
+     74.17267387500033,
+     76.71084212511778,
+     85.60731275007129,
+     60.88123454200104,
+     31.925490875262767
+    ],
+    "transport_attempts": 5,
+    "transport_failures": 0,
+    "model_requests": 102,
+    "mandatory_requests": 3,
+    "forfeit_turns": 5
+   },
+   "transcript_chain": "ec5a264bbcc607b28d9a9831ba2639c58773b5156f3f1fd9696804f8e1fb6716"
+  },
+  {
+   "accounting": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "reasoning_unknown_calls": 0,
+    "cached_tokens": 0,
+    "failed_calls": 0,
+    "unknown_cost_requests": 0,
+    "unreserved_failed_requests": 0,
+    "cost": "0",
+    "pending_cost": "0",
+    "reported_reasoning_tokens": 0,
+    "reasoning_split_status": "reported",
+    "cost_upper_bound": "0",
+    "cost_status": "exact",
+    "total_tokens": 0
+   },
+   "stats": {
+    "turns": 49,
+    "actions": 1046,
+    "rejections": 0,
+    "tools": 0,
+    "budget_exhaustions": 0
+   },
+   "transcript_chain": "832ab920aa05a28edefc3373e203d0f17514e66c8ed18ce0f700ade75f77a988"
+  }
+ ],
+ "opponent": "Normal (replica)",
+ "model_seat": 0,
+ "model_won": false,
+ "rounds_until_capital_falls": 49,
+ "preset": "Archipelago",
+ "diplomacy": "on",
+ "confirmed_cost_usd": "0",
+ "game_clock": {
+  "wall_seconds": 455.82698162505403,
+  "infrastructure_pause_seconds": 48.81385733606294,
+  "active_seconds": 407.0131242889911,
+  "active_limit_seconds": 5869.032195467502
+ },
+ "pending_cost_upper_bound_usd": "0",
+ "cost_usd": "0",
+ "cost_status": "exact",
+ "protocol": "batched-v4",
+ "post_game_accounting": {
+  "calls": 103,
+  "prompt_tokens": 6982017,
+  "completion_tokens": 337130,
+  "reasoning_tokens": null,
+  "reasoning_unknown_calls": 103,
+  "cached_tokens": 5767885,
+  "failed_calls": 0,
+  "unknown_cost_requests": 0,
+  "unreserved_failed_requests": 0,
+  "cost": "0",
+  "pending_cost": "0",
+  "reported_reasoning_tokens": 0,
+  "reasoning_split_status": "unreported_for_some_calls",
+  "cost_upper_bound": "0",
+  "cost_status": "exact",
+  "total_tokens": 7319147
+ },
+ "source_game_sha256": "13e2101a9aa2c6e61d5299845dbdcddcf00d456e62ef28865f72820ccf7c3712",
+ "published_redactions": [
+  "Removed wallet, billing-attempt, cache-qualification and referee-location fields.",
+  "Removed per-seat billing attempts, which hold provider request identifiers.",
+  "Local paths removed and account labels neutralized in any remaining text."
+ ]
+}

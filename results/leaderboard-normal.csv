@@ -1,0 +1,72 @@
+model,transport,condition,cohort,publication_status,wins,losses,scored,api_usd_per_rated_game_all_in
+anthropic/claude-fable-5.2,Claude Code subscription,B,Historical Normal B — memory-defect,archived defective memory cohort,10,2,12,0
+anthropic/claude-fable-5.2,Claude Code subscription,A,Historical Normal independent A,historical cohort retained,9,3,12,0
+anthropic/claude-fable-5.2,Claude Code subscription,B,Matched subscription rerun,official subscription rerun,10,2,12,0
+anthropic/claude-fable-5.2,Claude Code subscription,A',Nov20–21 second-account independent A′,historical cohort retained,12,0,12,0
+anthropic/claude-fable-5.2,Claude Code subscription,B',Nov20–21 fixed-memory B′,historical cohort retained,11,1,12,0
+anthropic/claude-haiku-5.5,Claude Code subscription,B,Historical Normal B — memory-defect,archived defective memory cohort,0,12,12,0
+anthropic/claude-haiku-5.5,Claude Code subscription,A,Historical Normal independent A,historical cohort retained,0,12,12,0
+anthropic/claude-haiku-5.5,Claude Code subscription,B',Nov20 pre-fix memory — memory-defect,archived defective memory cohort,0,4,4,0
+anthropic/claude-haiku-5.5,Claude Code subscription,A',Nov20–21 second-account independent A′,historical cohort retained,0,12,12,0
+anthropic/claude-haiku-5.5,Claude Code subscription,B',Nov20–21 fixed-memory B′,historical cohort retained,0,12,12,0
+anthropic/claude-opus-5.5,Claude Code subscription,B,Historical Normal B — memory-defect,superseded: adapter and strict parser,0,12,12,0
+anthropic/claude-opus-5.5,Claude Code subscription,A,Historical Normal independent A,superseded: adapter and strict parser,2,10,12,0
+anthropic/claude-opus-5.5,Claude Code subscription,A,Matched subscription rerun,official subscription rerun,5,7,12,0
+anthropic/claude-opus-5.5,Claude Code subscription,A',Matched subscription rerun,official subscription rerun,3,9,12,0
+anthropic/claude-opus-5.5,Claude Code subscription,B,Matched subscription rerun,official subscription rerun,4,8,12,0
+anthropic/claude-opus-5.5,Claude Code subscription,B',Matched subscription rerun,official subscription rerun,5,7,12,0
+anthropic/claude-opus-5.5,Claude Code subscription,A',Nov20–21 second-account independent A′,superseded: adapter and strict parser,3,9,12,0
+anthropic/claude-opus-5.5,Claude Code subscription,B',Nov20–21 fixed-memory B′,superseded: adapter and strict parser,2,10,12,0
+anthropic/claude-sonnet-5.5,Claude Code subscription,B,Historical Normal B — memory-defect,archived defective memory cohort,0,12,12,0
+anthropic/claude-sonnet-5.5,Claude Code subscription,A,Historical Normal independent A,historical cohort retained,0,12,12,0
+anthropic/claude-sonnet-5.5,Claude Code subscription,B',Nov20 pre-fix memory — memory-defect,archived defective memory cohort,0,12,12,0
+anthropic/claude-sonnet-5.5,Claude Code subscription,A',Nov20–21 second-account independent A′,historical cohort retained,0,12,12,0
+anthropic/claude-sonnet-5.5,Claude Code subscription,B',Nov20–21 fixed-memory B′,historical cohort retained,0,12,12,0
+deepseek/deepseek-v4-pro-0813,OpenRouter API,A,Historical Normal independent A,historical cohort retained,0,8,8,3.736362098857142857142857143
+deepseek/deepseek-v4-pro-0813,OpenRouter API,B,Nov20 pre-fix memory — memory-defect,archived defective memory cohort,0,1,1,3.736362098857142857142857143
+deepseek/deepseek-v4-pro-0813,OpenRouter API,B,Nov20–21 fixed-memory B,historical cohort retained,0,12,12,3.736362098857142857142857143
+deepseek/deepseek-v4-pro-0813,OpenRouter API,B',Nov20–21 fixed-memory B′,historical cohort retained,1,11,12,3.736362098857142857142857143
+deepseek/deepseek-v4-pro-0813,OpenRouter API,A,Nov20–21 remaining independent A,historical cohort retained,0,3,3,3.736362098857142857142857143
+deepseek/deepseek-v4.1-flash-1017,OpenRouter API,B,Historical Normal B — memory-defect,archived defective memory cohort,0,2,2,1.1174791005
+deepseek/deepseek-v4.1-flash-1017,OpenRouter API,A,Historical Normal independent A,historical cohort retained,2,10,12,1.1174791005
+deepseek/deepseek-v4.1-flash-1017,OpenRouter API,B',Nov20 pre-fix memory — memory-defect,archived defective memory cohort,0,2,2,1.1174791005
+deepseek/deepseek-v4.1-flash-1017,OpenRouter API,B,Nov20–21 fixed-memory B,historical cohort retained,1,11,12,1.1174791005
+deepseek/deepseek-v4.1-flash-1017,OpenRouter API,B',Nov20–21 fixed-memory B′,historical cohort retained,0,12,12,1.1174791005
+google/gemini-4-neon,Antigravity CLI subscription,A,Neon subscription frozen grid,complete subscription result,12,0,12,0
+google/gemini-4-neon,Antigravity CLI subscription,B,Neon subscription frozen grid,complete subscription result,12,0,12,0
+google/gemini-4-neon,Antigravity CLI subscription,B',Neon subscription frozen grid,complete subscription result,12,0,12,0
+meta/muse-spark-1.3,OpenRouter API,A,Historical Normal independent A,historical cohort retained,0,5,5,3.2423745125
+meta/muse-spark-1.3,OpenRouter API,B,Nov20–21 fixed-memory B,historical cohort retained,0,12,12,3.2423745125
+meta/muse-spark-1.3,OpenRouter API,B',Nov20–21 fixed-memory B′,historical cohort retained,0,12,12,3.2423745125
+meta/muse-spark-1.3,OpenRouter API,A,Nov20–21 remaining independent A,historical cohort retained,0,7,7,3.2423745125
+minimax/minimax-m3.1-flash,OpenRouter API,A,Historical Normal independent A,historical cohort retained,0,1,1,1.335753189848484848484848485
+minimax/minimax-m3.1-flash,OpenRouter API,B,Nov20–21 fixed-memory B,historical cohort retained,0,12,12,1.335753189848484848484848485
+minimax/minimax-m3.1-flash,OpenRouter API,B',Nov20–21 fixed-memory B′,historical cohort retained,0,11,11,1.335753189848484848484848485
+minimax/minimax-m3.1-flash,OpenRouter API,A,Nov20–21 remaining independent A,historical cohort retained,0,9,9,1.335753189848484848484848485
+minimax/minimax-m3.1-flash,OpenRouter API pinned DigitalOcean,A,DigitalOcean control,route control,0,4,4,0.6903313425
+moonshotai/kimi-k3.1-pro,Kimi Code CLI subscription,B,Archived turn-zero infrastructure branch,superseded: turn-zero infrastructure branch after provider error,0,1,1,0
+moonshotai/kimi-k3.1-pro,Kimi Code CLI subscription,A,Matched subscription rerun,official subscription rerun,4,7,11,0
+moonshotai/kimi-k3.1-pro,Kimi Code CLI subscription,B,Matched subscription rerun,official subscription rerun,1,0,1,0
+moonshotai/kimi-k3.1-pro,Kimi Code CLI subscription,B',Matched subscription rerun,official subscription rerun,0,4,4,0
+moonshotai/kimi-k3.1-pro,OpenRouter API,A,Historical Normal independent A,archived OpenRouter route,1,10,11,4.257690391694444444444444444
+moonshotai/kimi-k3.1-pro,OpenRouter API,B,Nov20–21 fixed-memory B,archived OpenRouter route,1,11,12,4.257690391694444444444444444
+moonshotai/kimi-k3.1-pro,OpenRouter API,B',Nov20–21 fixed-memory B′,archived OpenRouter route,1,11,12,4.257690391694444444444444444
+moonshotai/kimi-k3.1-pro,OpenRouter API,A,Nov20–21 remaining independent A,archived OpenRouter route,0,1,1,4.257690391694444444444444444
+openai/gpt-6-astra,Codex subscription,B,Historical Normal B — memory-defect,archived defective memory cohort,12,0,12,0
+openai/gpt-6-astra,Codex subscription,A,Historical Normal independent A,historical cohort retained,12,0,12,0
+openai/gpt-6-astra,Codex subscription,B,Nov20–21 fixed-memory B,historical cohort retained,12,0,12,0
+openai/gpt-6-astra,Codex subscription,B',Nov20–21 fixed-memory B′,historical cohort retained,12,0,12,0
+openai/gpt-6-luna,Codex subscription,B,Historical Normal B — memory-defect,archived defective memory cohort,0,1,1,0
+openai/gpt-6-luna,Codex subscription,A,Historical Normal independent A,historical cohort retained,0,1,1,0
+openai/gpt-6-luna,Codex subscription,B,Nov20–21 fixed-memory B,historical cohort retained,0,12,12,0
+openai/gpt-6-luna,Codex subscription,B',Nov20–21 fixed-memory B′,historical cohort retained,0,12,12,0
+openai/gpt-6.1-sol,Codex subscription,B,Historical Normal B — memory-defect,archived defective memory cohort,12,0,12,0
+openai/gpt-6.1-sol,Codex subscription,A,Historical Normal independent A,historical cohort retained,12,0,12,0
+openai/gpt-6.1-sol,Codex subscription,B,Nov20–21 fixed-memory B,historical cohort retained,12,0,12,0
+openai/gpt-6.1-sol,Codex subscription,B',Nov20–21 fixed-memory B′,historical cohort retained,12,0,12,0
+x-ai/grok-4.7,OpenRouter API,B,Nov23 newest flagships B,archived OpenRouter route,0,4,4,31.439806
+x-ai/grok-4.7,OpenRouter API,B',Nov23 newest flagships B′,archived OpenRouter route,0,3,3,31.439806
+z-ai/glm-5.3-prime,OpenRouter API,B,Nov23 newest flagships B,historical cohort retained,0,4,4,19.537660701
+z-ai/glm-5.3-prime,OpenRouter API,B',Nov23 newest flagships B′,historical cohort retained,2,4,6,19.537660701
+z-ai/glm-5.3-prime,OpenRouter API,B,November 23 flagship extension,existing results stand,1,2,3,19.537660701
+z-ai/glm-5.3-prime,OpenRouter API,B',November 23 flagship extension,existing results stand,2,1,3,19.537660701

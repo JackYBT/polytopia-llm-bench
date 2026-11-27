@@ -1,0 +1,595 @@
+{
+ "observed_epoch": 1795712685.1399949,
+ "status": "final_with_Kimi_partial",
+ "models": [
+  {
+   "label": "Astra",
+   "model_id": "openai/gpt-6-astra",
+   "condition": "A",
+   "status": "final",
+   "wins": 11,
+   "losses": 1,
+   "scored": 12,
+   "model_incompletes": 0,
+   "unscored_cells": [],
+   "receipts": [
+    {
+     "cell": 0,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 28,
+     "game": "games/crazy/openai-gpt-6-astra/cell-000/game.json",
+     "game_sha256": "ac43653e45634ecf2cc84fa40bc2abbb34fe1e615e29e03338e07f5f67d60e33",
+     "score_epoch": 1795666346.586606
+    },
+    {
+     "cell": 1,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 27,
+     "game": "games/crazy/openai-gpt-6-astra/cell-001/game.json",
+     "game_sha256": "57967a51df9c6b7fa34331068605f51215ace7ae0aaa2b19d15551e8e1b4baef",
+     "score_epoch": 1795667322.887533
+    },
+    {
+     "cell": 2,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 23,
+     "game": "games/crazy/openai-gpt-6-astra/cell-002/game.json",
+     "game_sha256": "bbead31a2a9df0a72bb8d20564f1eafc9eaa89fbf5e90177ddf523fd40acaeb8",
+     "score_epoch": 1795668018.2798028
+    },
+    {
+     "cell": 3,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 32,
+     "game": "games/crazy/openai-gpt-6-astra/cell-003/game.json",
+     "game_sha256": "941cd3889ad7ed4b17d4c3e81a0f2372dbbaab554ffb88e0894b59120eb9ae30",
+     "score_epoch": 1795668907.824296
+    },
+    {
+     "cell": 4,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 24,
+     "game": "games/crazy/openai-gpt-6-astra/cell-004/game.json",
+     "game_sha256": "44a2f7744d5bbb069ea8167068b4fccfca8a8dad61ccd65bb78fa50f129be4cf",
+     "score_epoch": 1795669573.459378
+    },
+    {
+     "cell": 5,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 23,
+     "game": "games/crazy/openai-gpt-6-astra/cell-005/game.json",
+     "game_sha256": "a927ceab18ec15c3aa4d4b23020266bdbdeacd5ddddd01678ca596f42270fbb4",
+     "score_epoch": 1795670169.973353
+    },
+    {
+     "cell": 6,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 32,
+     "game": "games/crazy/openai-gpt-6-astra/cell-006/game.json",
+     "game_sha256": "edbdc30a16f41a7580fd1f7d290c740acf77b8960f6cd2e187f733332b976501",
+     "score_epoch": 1795671574.936349
+    },
+    {
+     "cell": 7,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 22,
+     "game": "games/crazy/openai-gpt-6-astra/cell-007/game.json",
+     "game_sha256": "99c06a44b203d7d836b75573132dc36b414b6544b489815c638ce10438582616",
+     "score_epoch": 1795672236.215672
+    },
+    {
+     "cell": 8,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 22,
+     "game": "games/crazy/openai-gpt-6-astra/cell-008/game.json",
+     "game_sha256": "bcfcd5138f8f937fc97377063096e1f306e4e04a9e8f684cb14051cd85977a5d",
+     "score_epoch": 1795672867.033293
+    },
+    {
+     "cell": 9,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 19,
+     "game": "games/crazy/openai-gpt-6-astra/cell-009/game.json",
+     "game_sha256": "f25617c122df6d1a3faca15f3733880b42524aa4956c3e4f16ea4c8586bb14e7",
+     "score_epoch": 1795673402.699937
+    },
+    {
+     "cell": 10,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 35,
+     "game": "games/crazy/openai-gpt-6-astra/cell-010/game.json",
+     "game_sha256": "ceed4be04ded84c048c23b142c5dec96958b904fcf7c1da7d4bec2ee78e7fe3e",
+     "score_epoch": 1795674937.8614998
+    },
+    {
+     "cell": 11,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 24,
+     "game": "games/crazy/openai-gpt-6-astra/cell-011/game.json",
+     "game_sha256": "22b78b5656a6eea6d59d7014939639359afe0b4d25538d946d75ba8b98062bf2",
+     "score_epoch": 1795675501.3618848
+    }
+   ]
+  },
+  {
+   "label": "Sol",
+   "model_id": "openai/gpt-6.1-sol",
+   "condition": "A",
+   "status": "final",
+   "wins": 9,
+   "losses": 3,
+   "scored": 12,
+   "model_incompletes": 0,
+   "unscored_cells": [],
+   "receipts": [
+    {
+     "cell": 0,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 30,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-000/game.json",
+     "game_sha256": "f7fc1a302505e046870cb67662c06c2286c2eb42a39ef53851d0223a0edfbdc2",
+     "score_epoch": 1795666331.936503
+    },
+    {
+     "cell": 1,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 31,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-001/game.json",
+     "game_sha256": "e0a3bfd532b393361a4756609d840d847a5c6d1b00029a7f9fefec5c5731ee29",
+     "score_epoch": 1795667174.6110091
+    },
+    {
+     "cell": 2,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 19,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-002/game.json",
+     "game_sha256": "de6285a90e92883f0089fb84f6de93e339140b4dd12e1de3ee4addf14117e1d1",
+     "score_epoch": 1795667678.6488562
+    },
+    {
+     "cell": 3,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 21,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-003/game.json",
+     "game_sha256": "36c6bda0f0651cbd5de87bb9fd0270ab0a84dbbd974aa4109a220e92e9415df9",
+     "score_epoch": 1795668150.707629
+    },
+    {
+     "cell": 4,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 19,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-004/game.json",
+     "game_sha256": "403b5f15fa07bfd2622126e3bf114ea1333cf3e04f274e4bf466175b44338b88",
+     "score_epoch": 1795668783.906469
+    },
+    {
+     "cell": 5,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 22,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-005/game.json",
+     "game_sha256": "4f695d76a86e55c7c5caeaa47f5fdcda9bf6f9fb1aa04f61a1f5dce0915d1fac",
+     "score_epoch": 1795669583.650263
+    },
+    {
+     "cell": 6,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 31,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-006/game.json",
+     "game_sha256": "d62cd24bb23d7135745fc3d7e4f2ec9137adff512446de96c30dff8cc6fa7afe",
+     "score_epoch": 1795671511.8188999
+    },
+    {
+     "cell": 7,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 32,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-007/game.json",
+     "game_sha256": "b57e9df1ba3b727452a5a508dce9da16b12a5d6eb16cc576c7cd982cde227ec9",
+     "score_epoch": 1795672783.2566028
+    },
+    {
+     "cell": 8,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 28,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-008/game.json",
+     "game_sha256": "d1b1bf4be8b42a163604173618a4edde10d05a041ee0e49ff52d700837f2884a",
+     "score_epoch": 1795673388.717979
+    },
+    {
+     "cell": 9,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 28,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-009/game.json",
+     "game_sha256": "c1938ae10a3306b6fecc9979dec58136f1f0a7e4fbecb1279ccf573505eb12ce",
+     "score_epoch": 1795674303.725599
+    },
+    {
+     "cell": 10,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 36,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-010/game.json",
+     "game_sha256": "98e81148b52d3567339123a23161e6138be17776cc6863f9744495b62ce5be1a",
+     "score_epoch": 1795675792.0044749
+    },
+    {
+     "cell": 11,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 24,
+     "game": "games/crazy/openai-gpt-6-1-sol/cell-011/game.json",
+     "game_sha256": "2f9dc6d232e054d2a3745e819d13f99e721ebb2d58ba9f1ba793b1500456e218",
+     "score_epoch": 1795676575.591249
+    }
+   ]
+  },
+  {
+   "label": "Fable",
+   "model_id": "anthropic/claude-fable-5.2",
+   "condition": "A",
+   "status": "final",
+   "wins": 4,
+   "losses": 8,
+   "scored": 12,
+   "model_incompletes": 0,
+   "unscored_cells": [],
+   "receipts": [
+    {
+     "cell": 0,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 40,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-000/game.json",
+     "game_sha256": "cae3ee8a44cfd22df451a6d37cbb2e1a6417b6d35ed4143788807f29a9906f02",
+     "score_epoch": 1795667293.5162098
+    },
+    {
+     "cell": 1,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 26,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-001/game.json",
+     "game_sha256": "250a36c3c2e35a9b55a25fb9f728ffad0c50e431f1febf566f951aaf272d8a9b",
+     "score_epoch": 1795668042.7085161
+    },
+    {
+     "cell": 2,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 25,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-002/game.json",
+     "game_sha256": "ee76911ef17612890e9520b43ea00eb60ef2483a46ab60c13466176d017aeec1",
+     "score_epoch": 1795668772.8437078
+    },
+    {
+     "cell": 3,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 19,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-003/game.json",
+     "game_sha256": "24cb440570e411274fc54b020523ea869768aa384388ae45a86ce6e9bfecac8a",
+     "score_epoch": 1795669267.281209
+    },
+    {
+     "cell": 4,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 28,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-004/game.json",
+     "game_sha256": "f61c24a81fb793c9734c08671c9afcdd01867d8e8d6bf1c7d626cf59d8a7ebda",
+     "score_epoch": 1795670989.4880698
+    },
+    {
+     "cell": 5,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 27,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-005/game.json",
+     "game_sha256": "240fc8996169e842ac05adb760fd1a46c4cdb61ddcdad5ee41b3eb1467e9a519",
+     "score_epoch": 1795672233.860497
+    },
+    {
+     "cell": 6,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 27,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-006/game.json",
+     "game_sha256": "c929ff9664dd1e4cc1ac3135133e67a21090d13bd726d6254bd5d1e1915527c7",
+     "score_epoch": 1795673690.467253
+    },
+    {
+     "cell": 7,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 42,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-007/game.json",
+     "game_sha256": "c49b4cf23fee22739e094e99a57f87e37174d2a5d587e92b0519eafaa95e7566",
+     "score_epoch": 1795674765.9315999
+    },
+    {
+     "cell": 8,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 26,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-008/game.json",
+     "game_sha256": "fb2dfac35768f275d2453f6657dae4bc167313eee54d2f2a64b165a6f5d975ad",
+     "score_epoch": 1795675230.980059
+    },
+    {
+     "cell": 9,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 33,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-009/game.json",
+     "game_sha256": "577334de327d2da87c0304638aa83f46cde2dfadc6095f134cefc06877b69145",
+     "score_epoch": 1795676093.9941728
+    },
+    {
+     "cell": 10,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 37,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-010/game.json",
+     "game_sha256": "da2393cdebc6b23cabd399109a8ca0da53ffb91d13d92a5d6e49b050ca8f2736",
+     "score_epoch": 1795677115.513898
+    },
+    {
+     "cell": 11,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 29,
+     "game": "games/crazy/anthropic-claude-fable-5-2/cell-011/game.json",
+     "game_sha256": "8b2f6cf31380cce64f47a0f548c8154d8492e3fef54f9a5ee45e3985d5ecbebc",
+     "score_epoch": 1795678032.820364
+    }
+   ]
+  },
+  {
+   "label": "Neon",
+   "model_id": "google/gemini-4-neon",
+   "condition": "A",
+   "status": "final",
+   "wins": 10,
+   "losses": 2,
+   "scored": 12,
+   "model_incompletes": 0,
+   "unscored_cells": [],
+   "receipts": [
+    {
+     "cell": 0,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 23,
+     "game": "games/crazy/google-gemini-4-neon/cell-000/game.json",
+     "game_sha256": "3e4f08d550db2e424355b7c6d16a5273ffddc85e3d5eafb40e00cfeb8ec08cc1",
+     "score_epoch": 1795669734.0553348
+    },
+    {
+     "cell": 1,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 27,
+     "game": "games/crazy/google-gemini-4-neon/cell-001/game.json",
+     "game_sha256": "e1681bbb01eddd4eee7756d0eb83b9ed690bc373510e1bcbaa7426620b89257f",
+     "score_epoch": 1795675682.052222
+    },
+    {
+     "cell": 2,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 17,
+     "game": "games/crazy/google-gemini-4-neon/cell-002/game.json",
+     "game_sha256": "b0a179a22e134bd4ee5d0909b8649ba4b7cf7939daf0dd6a7dfbe79990c6b7ef",
+     "score_epoch": 1795678327.829083
+    },
+    {
+     "cell": 3,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 26,
+     "game": "games/crazy/google-gemini-4-neon/cell-003/game.json",
+     "game_sha256": "4e2c333bde1c01fd30561f8e6dc7a6d8a42892606d1f526cecf251d72ad38459",
+     "score_epoch": 1795682228.567265
+    },
+    {
+     "cell": 4,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 17,
+     "game": "games/crazy/google-gemini-4-neon/cell-004/game.json",
+     "game_sha256": "9872ce46c995529a1d8a6740aea01afd33648fe8e7029f2d9f6f6b483cfeedf9",
+     "score_epoch": 1795684766.258186
+    },
+    {
+     "cell": 5,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 37,
+     "game": "games/crazy/google-gemini-4-neon/cell-005/game.json",
+     "game_sha256": "24319bd571e38569d6a5d6d404155d5aa697ffab4174e6e288e6949efc178be1",
+     "score_epoch": 1795691612.631099
+    },
+    {
+     "cell": 6,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 22,
+     "game": "games/crazy/google-gemini-4-neon/cell-006/game.json",
+     "game_sha256": "18e2fafff15255650e21e21f01454d1b8e6c13fd09aa0beaaf70119c651596f5",
+     "score_epoch": 1795694823.905376
+    },
+    {
+     "cell": 7,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 23,
+     "game": "games/crazy/google-gemini-4-neon/cell-007/game.json",
+     "game_sha256": "e1c8aa066271a93abdafbc182e5b98f045a4504bd6d33798161cae4b018c820f",
+     "score_epoch": 1795698747.5816278
+    },
+    {
+     "cell": 8,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 31,
+     "game": "games/crazy/google-gemini-4-neon/cell-008/game.json",
+     "game_sha256": "de64e2f18d5d54bc396e27f29588e0c32327f655e7aa0aba02dbbb22e5f135ba",
+     "score_epoch": 1795704258.2341619
+    },
+    {
+     "cell": 9,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 42,
+     "game": "games/crazy/google-gemini-4-neon/cell-009/game.json",
+     "game_sha256": "3ede7b00fe2ef99f6c9315447b9aaf1284c665ed471dd84c0fdbedd07c5dc7b9",
+     "score_epoch": 1795712683.930372
+    },
+    {
+     "cell": 10,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 25,
+     "game": "games/crazy/google-gemini-4-neon/cell-010/game.json",
+     "game_sha256": "31376bb7c959bb47327d3126a896aa045c9a680518ac424835e3f7b4ea343051",
+     "score_epoch": 1795710875.111242
+    },
+    {
+     "cell": 11,
+     "attempt": 1,
+     "outcome": "win",
+     "round": 14,
+     "game": "games/crazy/google-gemini-4-neon/cell-011/game.json",
+     "game_sha256": "a88fc64b1002d15ea51b7bf52ea734465f8cf61b661739c582e3e464ffa891c6",
+     "score_epoch": 1795708163.047769
+    }
+   ]
+  },
+  {
+   "label": "Kimi",
+   "model_id": "moonshotai/kimi-k3.1-pro",
+   "condition": "A",
+   "status": "partial_closed_quota",
+   "wins": 0,
+   "losses": 8,
+   "scored": 8,
+   "model_incompletes": 0,
+   "unscored_cells": [
+    4,
+    6,
+    7,
+    11
+   ],
+   "receipts": [
+    {
+     "cell": 0,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 20,
+     "game": "games/crazy/moonshotai-kimi-k3-1-pro/cell-000/game.json",
+     "game_sha256": "0f912fb90e412e1401e67a5e43012d254b8158242faf5fa427931b6a01fac7c8",
+     "score_epoch": 1795697008.920099
+    },
+    {
+     "cell": 1,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 25,
+     "game": "games/crazy/moonshotai-kimi-k3-1-pro/cell-001/game.json",
+     "game_sha256": "c3939d62ed0e8ec1ba6041890a493408ae4b20fbca78bca407fc1426b6832702",
+     "score_epoch": 1795701666.418224
+    },
+    {
+     "cell": 2,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 22,
+     "game": "games/crazy/moonshotai-kimi-k3-1-pro/cell-002/game.json",
+     "game_sha256": "14720b1f2b0a1714b22ef3fc7933d80c9c6963356f52613b1db54fb08960cfe0",
+     "score_epoch": 1795705246.278682
+    },
+    {
+     "cell": 3,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 28,
+     "game": "games/crazy/moonshotai-kimi-k3-1-pro/cell-003/game.json",
+     "game_sha256": "102b7f4c10636097a182380343a7dd95451f1a8decc05ab525f2f147a9a3c22e",
+     "score_epoch": 1795708724.417108
+    },
+    {
+     "cell": 5,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 21,
+     "game": "games/crazy/moonshotai-kimi-k3-1-pro/cell-005/game.json",
+     "game_sha256": "5d02e3272d3eaefb7cc48f8152a86765c36dc1a8c5c20f8ac118817a71520980",
+     "score_epoch": 1795710348.661105
+    },
+    {
+     "cell": 8,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 24,
+     "game": "games/crazy/moonshotai-kimi-k3-1-pro/cell-008/game.json",
+     "game_sha256": "e163334ba00449b098a3d4e2ebc1562ec18067b28b0a562124cdbd5842017b12",
+     "score_epoch": 1795709137.548846
+    },
+    {
+     "cell": 9,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 27,
+     "game": "games/crazy/moonshotai-kimi-k3-1-pro/cell-009/game.json",
+     "game_sha256": "b50c3164c0393db0ebb241e29b079723cdd34e4bc95d1ee3132f958ee338e21e",
+     "score_epoch": 1795709351.26174
+    },
+    {
+     "cell": 10,
+     "attempt": 1,
+     "outcome": "loss",
+     "round": 26,
+     "game": "games/crazy/moonshotai-kimi-k3-1-pro/cell-010/game.json",
+     "game_sha256": "9090ddf9205a0bb5e80dd642009f7f35fc705ce8febab42d972e3425b6b714fa",
+     "score_epoch": 1795710514.218913
+    }
+   ]
+  }
+ ],
+ "subscription_stop_USD": "640",
+ "API_cash_USD": "0",
+ "Crazy_compute_allowance_USD": "6.90",
+ "disclosures": [
+  "Frozen Crazy engine replica and registered custom map grid; no retail Elo claim.",
+  "The common L1-L4 decoder, setup-clock exclusion and committed-state infrastructure resume apply.",
+  "Kimi is closed by PRIMARY and the operator at zero wins and eight committed losses.",
+  "Kimi cells 4, 6, 7 and 11 are unscored due to quota; they are not model incompletes.",
+  "Kimi seven-day quota is 100 percent and resets 2026-12-02 at 09:24:03 PT.",
+  "Kimi automatic resume is cancelled; only PRIMARY may authorize resumption.",
+  "Normal Kimi B and B prime remain parked.",
+  "Kimi cell 7 has a preserved rated raw game but no committed series score; it is excluded under the explicit PRIMARY partial closure.",
+  "Extra Kimi credits were supplied by the operator; their cash consumption is not quantified here.",
+  "Prior partials and all source records remain intact."
+ ]
+}
