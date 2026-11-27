@@ -9,17 +9,21 @@ Results were frozen on 2026-11-26 at 04:00 PT.
 > You can inspect the harness, the prompt protocol, the adapters, the frozen results and every scored game.
 > You cannot yet re-simulate games locally.
 
-![Leaderboard against the Normal AI replica](charts/polytopia-llm-leaderboard-final.png)
-
 ## Results
+
+The full write-up is in [`docs/JOURNAL.md`](docs/JOURNAL.md). It covers the method, the score and 95% Wilson interval definitions behind the charts, the cross-game memory result, the harness findings for Grok, Kimi and Opus, the Crazy series details and the fine print.
+
+![Win rate with 95% Wilson intervals against the Crazy AI replica](charts/polytopia-bench-crazy-1600x900.png)
+
+![Win rate with 95% Wilson intervals against the Normal AI replica](charts/polytopia-bench-normal-1600x900.png)
+
+Each chart shows the win rate in percent, a 95% Wilson score interval, and one dot per scored game.
 
 ### Against the Normal AI replica
 
 The full table is in [`results/leaderboard-normal.csv`](results/leaderboard-normal.csv), with one row per model, route, setup and cohort.
 The frozen source is [`results/normal-frozen-20261126.json`](results/normal-frozen-20261126.json).
 Historical cohorts, archived defective-memory cohorts and matched reruns are reported separately and are never pooled.
-
-![Median rounds to capture the Normal AI capital](charts/polytopia-llm-speed-final.png)
 
 ### Against the Crazy AI replica
 
@@ -35,8 +39,6 @@ Setup A, the same 12 maps, no cross-game memory, the top five models from the No
 
 Kimi's four remaining cells are unscored because of quota, and they are not counted as model incompletes.
 The frozen source is [`results/crazy-frozen-20261126.json`](results/crazy-frozen-20261126.json) and the table is [`results/leaderboard-crazy.csv`](results/leaderboard-crazy.csv).
-
-![Wins against the Crazy AI replica](charts/polytopia-llm-crazy-final.png)
 
 ## Method
 
@@ -77,12 +79,12 @@ The frozen source is [`results/crazy-frozen-20261126.json`](results/crazy-frozen
 | Path | Contents |
 |---|---|
 | `bench/` | The harness: turn loop, referee interface, tools, prompts, the lenient decoder and the model adapters. It is the code that ran the frozen Crazy series, with local paths, CLI locations and account labels neutralized. Earlier Normal cohorts ran earlier revisions of the same `batched-v4` protocol. |
-| `tools/` | Support modules imported by `bench/`. |
+| `tools/` | Support modules imported by `bench/`, and `journal_stats.py`, which recomputes every number in the write-up. |
 | `sandbox/` | Container definitions for the no-network Python tool sandbox. |
-| `docs/` | The benchmark protocol. |
+| `docs/` | The write-up (`JOURNAL.md`) and the benchmark protocol (`PROTOCOL.md`). |
 | `results/` | Frozen results, leaderboards and `PROVENANCE.json`. |
 | `games/` | Every scored LLM-versus-AI game: a `game.json` summary and a `public_log.json` replay from the model's fogged view. `games/INDEX.json` lists them all. |
-| `charts/` | Leaderboard, speed and Crazy charts. |
+| `charts/` | The win-rate charts with 95% Wilson intervals, plus the earlier leaderboard, speed and Crazy charts. |
 | `tests/` | Offline unit tests that run without the engine. |
 
 ## What is not included
