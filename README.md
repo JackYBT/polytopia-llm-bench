@@ -16,6 +16,7 @@ The full write-up is in [`docs/JOURNAL.md`](docs/JOURNAL.md). It covers the meth
 ![Combined score with 95% Wilson intervals, Crazy AI games counted twice](charts/polytopia-bench-combined-1600x1200.png)
 
 The combined score pools Normal and Crazy games and counts each Crazy game twice. Its definition and interval method are in [`docs/JOURNAL.md`](docs/JOURNAL.md#combined-score).
+Lab logos are trademarks of their owners, shown only to identify each model.
 
 ![Win rate with 95% Wilson intervals against the Crazy AI replica](charts/polytopia-bench-crazy-1600x900.png)
 

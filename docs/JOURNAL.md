@@ -106,6 +106,7 @@ Examples are Fable's 12–0 in setup A′, Kimi's archived OpenRouter 3–33 and
 ### Combined score
 
 `charts/polytopia-bench-combined-1600x1200.png` ranks all 15 models on one score that pools Normal and Crazy games, with each Crazy game counted twice.
+Lab logos are trademarks of their owners, shown only to identify each model.
 
 For a model with $N_w$ wins in $N_n$ scored Normal games and $C_w$ wins in $C_n$ scored Crazy games:
 
