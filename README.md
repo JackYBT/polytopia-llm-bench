@@ -13,6 +13,10 @@ Results were frozen on 2026-11-26 at 04:00 PT.
 
 The full write-up is in [`docs/JOURNAL.md`](docs/JOURNAL.md). It covers the method, the score and 95% Wilson interval definitions behind the charts, the cross-game memory result, the harness findings for Grok, Kimi and Opus, the Crazy series details and the fine print.
 
+![Combined score with 95% Wilson intervals, Crazy AI games counted twice](charts/polytopia-bench-combined-1600x1200.png)
+
+The combined score pools Normal and Crazy games and counts each Crazy game twice. Its definition and interval method are in [`docs/JOURNAL.md`](docs/JOURNAL.md#combined-score).
+
 ![Win rate with 95% Wilson intervals against the Crazy AI replica](charts/polytopia-bench-crazy-1600x900.png)
 
 ![Win rate with 95% Wilson intervals against the Normal AI replica](charts/polytopia-bench-normal-1600x900.png)

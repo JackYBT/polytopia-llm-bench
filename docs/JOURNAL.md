@@ -103,6 +103,43 @@ The three 36–0 models are listed in order of Normal speed. Other exact ties ar
 Every route, setup A′ cohort, archived cohort and unscored count remains in [`results/leaderboard-normal.csv`](../results/leaderboard-normal.csv) and [`results/normal-frozen-20261126.json`](../results/normal-frozen-20261126.json).
 Examples are Fable's 12–0 in setup A′, Kimi's archived OpenRouter 3–33 and MiniMax's DigitalOcean 0–4.
 
+### Combined score
+
+`charts/polytopia-bench-combined-1600x1200.png` ranks all 15 models on one score that pools Normal and Crazy games, with each Crazy game counted twice.
+
+For a model with $N_w$ wins in $N_n$ scored Normal games and $C_w$ wins in $C_n$ scored Crazy games:
+
+$$S = 100 \cdot \frac{N_w + 2C_w}{N_n + 2C_n}.$$
+
+The Normal counts are the chart rows above. The Crazy counts come from `results/crazy-frozen-20261126.json`. Models without Crazy games have $C_n = 0$, so their score is their Normal win rate.
+
+Weighting changes the effective sample size. The interval is the 95% Wilson score interval from above, with $p = S/100$ and $n$ replaced by the Kish effective sample size for weights of 1 and 2:
+
+$$n_\text{eff} = \frac{(\sum w_i)^2}{\sum w_i^2} = \frac{(N_n + 2C_n)^2}{N_n + 4C_n}.$$
+
+For a model with 36 Normal and 12 Crazy games, $n_\text{eff} = 60^2 / 84 \approx 42.9$. Models without Crazy games keep $n_\text{eff} = N_n$.
+
+| Model | Normal | Crazy | Score | 95% CI | n_eff |
+|---|---|---|---:|---|---:|
+| GPT-6 Astra | 36–0 | 11–1 | 96.7 | 86.4 to 99.2 | 42.86 |
+| Gemini 4 Neon | 36–0 | 10–2 | 93.3 | 81.8 to 97.8 | 42.86 |
+| GPT-6.1 Sol | 36–0 | 9–3 | 90.0 | 77.5 to 95.9 | 42.86 |
+| Claude Fable 5.2 | 30–6 | 4–8 | 63.3 | 48.4 to 76.1 | 42.86 |
+| Claude Opus 5.5 | 14–22 | none | 38.9 | 24.8 to 55.1 | 36.00 |
+| GLM 5.3 Prime | 5–11 | none | 31.2 | 14.2 to 55.6 | 16.00 |
+| Kimi K3.1 Pro | 5–11 | 0–8 | 15.6 | 5.7 to 36.0 | 21.33 |
+| DeepSeek V4.1 Flash | 3–33 | none | 8.3 | 2.9 to 21.8 | 36.00 |
+| DeepSeek V4 Pro | 1–34 | none | 2.9 | 0.5 to 14.5 | 35.00 |
+| Meta Muse Spark 1.3 | 0–36 | none | 0.0 | 0.0 to 9.6 | 36.00 |
+| MiniMax M3.1 Flash | 0–33 | none | 0.0 | 0.0 to 10.4 | 33.00 |
+| GPT-6 Luna | 0–25 | none | 0.0 | 0.0 to 13.3 | 25.00 |
+| Claude Haiku 5.5 | 0–24 | none | 0.0 | 0.0 to 13.8 | 24.00 |
+| Claude Sonnet 5.5 | 0–24 | none | 0.0 | 0.0 to 13.8 | 24.00 |
+| Grok 4.7 | 0–7 | none | 0.0 | 0.0 to 35.4 | 7.00 |
+
+Only the top five Normal models played the Crazy series, so the weighting changes only their scores.
+`python3 tools/journal_stats.py --check` recomputes this table from the frozen files and checks it against the chart.
+
 ## 3. Method and setups
 
 - Each game is a 1v1 between the model and a replica of the game's built-in AI, at Normal or Crazy difficulty.

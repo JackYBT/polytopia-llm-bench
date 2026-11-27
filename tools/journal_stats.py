@@ -4,6 +4,8 @@ Usage: python3 tools/journal_stats.py            prints the numbers as JSON
        python3 tools/journal_stats.py --check    also checks them against the published chart tables
 
 Win rate is 100 * wins / scored games. The interval is the 95% Wilson score interval.
+The combined score weights each Crazy game 2x: 100 * (Nw + 2 Cw) / (Nn + 2 Cn). Its interval is the 95% Wilson
+interval evaluated at the Kish effective sample size n_eff = (Nn + 2 Cn)^2 / (Nn + 4 Cn).
 """
 from __future__ import annotations
 
@@ -46,10 +48,20 @@ CHART_NORMAL = {"Gemini 4 Neon": (36, 0, 90.4, 100.0), "GPT-6 Astra": (36, 0, 90
                 "MiniMax M3.1 Flash": (0, 33, 0.0, 10.4), "GPT-6 Luna": (0, 25, 0.0, 13.3),
                 "Claude Haiku 5.5": (0, 24, 0.0, 13.8), "Claude Sonnet 5.5": (0, 24, 0.0, 13.8),
                 "Grok 4.7": (0, 7, 0.0, 35.4)}
+CRAZY_WEIGHT = 2
+# Published combined chart: label -> (score_pct, ci_lo_pct, ci_hi_pct), one decimal.
+CHART_COMBINED = {"GPT-6 Astra": (96.7, 86.4, 99.2), "Gemini 4 Neon": (93.3, 81.8, 97.8),
+                  "GPT-6.1 Sol": (90.0, 77.5, 95.9), "Claude Fable 5.2": (63.3, 48.4, 76.1),
+                  "Claude Opus 5.5": (38.9, 24.8, 55.1), "GLM 5.3 Prime": (31.2, 14.2, 55.6),
+                  "Kimi K3.1 Pro": (15.6, 5.7, 36.0), "DeepSeek V4.1 Flash": (8.3, 2.9, 21.8),
+                  "DeepSeek V4 Pro": (2.9, 0.5, 14.5), "Meta Muse Spark 1.3": (0.0, 0.0, 9.6),
+                  "MiniMax M3.1 Flash": (0.0, 0.0, 10.4), "GPT-6 Luna": (0.0, 0.0, 13.3),
+                  "Claude Haiku 5.5": (0.0, 0.0, 13.8), "Claude Sonnet 5.5": (0.0, 0.0, 13.8),
+                  "Grok 4.7": (0.0, 0.0, 35.4)}
 
 
-def wilson(wins: int, n: int, z: float = Z95) -> tuple[float, float]:
-    """95% Wilson score interval for wins out of n, in percent."""
+def wilson(wins: float, n: float, z: float = Z95) -> tuple[float, float]:
+    """95% Wilson score interval for a proportion wins / n, in percent. n may be an effective sample size."""
     p = wins / n
     denom = 1 + z * z / n
     center = (p + z * z / (2 * n)) / denom
@@ -103,6 +115,23 @@ def crazy_rows(crazy: dict) -> list[dict]:
         rows.append(row(LABELS[m["model_id"]], m["wins"], m["losses"], status=m["status"],
                         median_win_round=statistics.median(rounds) if rounds else None))
     return sorted(rows, key=lambda r: (-r["win_rate_pct"], r["losses"]))
+
+
+def combined_rows(normal_chart: list[dict], crazy_chart: list[dict]) -> list[dict]:
+    """Normal and Crazy games pooled per model, each Crazy game weighted CRAZY_WEIGHT times."""
+    crazy_by_label = {r["label"]: r for r in crazy_chart}
+    rows = []
+    for nr in normal_chart:
+        cr = crazy_by_label.get(nr["label"], {"wins": 0, "n": 0})
+        weighted_wins = nr["wins"] + CRAZY_WEIGHT * cr["wins"]
+        weighted_games = nr["n"] + CRAZY_WEIGHT * cr["n"]
+        n_eff = weighted_games ** 2 / (nr["n"] + CRAZY_WEIGHT ** 2 * cr["n"])
+        p = weighted_wins / weighted_games
+        lo, hi = wilson(p * n_eff, n_eff)
+        rows.append({"label": nr["label"], "score_pct": round(100 * p, 1), "ci95_pct": [round(lo, 1), round(hi, 1)],
+                     "n_eff": round(n_eff, 2), "normal": [nr["wins"], nr["losses"]],
+                     "crazy": [cr["wins"], cr["n"] - cr["wins"]] if cr["n"] else None})
+    return sorted(rows, key=lambda r: (-r["score_pct"], -r["n_eff"]))
 
 
 def crazy_cells(crazy: dict) -> dict:
@@ -174,6 +203,7 @@ def compute() -> dict:
                   "crazy": sum(g["series"] == "crazy" for g in index)},
         "models": len(models), "labs": len({m.split("/")[0] for m in models}),
         "normal_chart": normal_rows(normal), "crazy_chart": crazy_rows(crazy), "crazy_cells": crazy_cells(crazy),
+        "combined_chart": combined_rows(normal_rows(normal), crazy_rows(crazy)),
         "crazy_disclosures": crazy["disclosures"],
         "memory": {
             "Claude Fable 5.2": memory(normal, "anthropic/claude-fable-5.2", {
@@ -197,6 +227,9 @@ def check(stats: dict) -> list[str]:
         got = {r["label"]: (r["wins"], r["losses"], *r["ci95_pct"]) for r in rows}
         if got != table:
             problems.append(f"chart table differs: {sorted(set(got.items()) ^ set(table.items()))}")
+    got = {r["label"]: (r["score_pct"], *r["ci95_pct"]) for r in stats["combined_chart"]}
+    if got != CHART_COMBINED:
+        problems.append(f"combined table differs: {sorted(set(got.items()) ^ set(CHART_COMBINED.items()))}")
     return problems
 
 
