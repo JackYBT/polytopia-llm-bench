@@ -209,7 +209,7 @@ The forfeit rate is forfeited turns divided by ended own turns, from `strict_and
 ## 6. Crazy AI series details
 
 - The series used setup A, no cross-game memory and the same 12 maps, with GPT-6 Astra, Gemini 4 Neon, GPT-6.1 Sol, Claude Fable 5.2 and Kimi K3.1 Pro: the five best no-memory Normal records when the series was registered on 2026-11-25.
-- At registration, Kimi's unfinished own-CLI setup A run stood at 4–1, and Claude Opus 5.5's fixed-adapter rerun stood at 3–6. Opus, fifth on the final Normal chart, did not play the Crazy series.
+- At registration, Kimi's unfinished own-CLI setup A run stood at 4–1, and Claude Opus 5.5's fixed-adapter setup A rerun had finished at 5–7. Opus, fifth on the final Normal chart, did not play the Crazy series.
 - The Crazy replica plays with handicap 4, against the model's handicap 1.
 - Results, intervals and median win rounds are in sections 1 and 2.
 - Kimi K3.1 Pro closed at 0–8 when its seven-day subscription quota reached 100 percent.

@@ -32,7 +32,7 @@ Historical cohorts, archived defective-memory cohorts and matched reruns are rep
 
 ### Against the Crazy AI replica
 
-Setup A, the same 12 maps, no cross-game memory, with GPT-6 Astra, Gemini 4 Neon, GPT-6.1 Sol, Claude Fable 5.2 and Kimi K3.1 Pro: the five best no-memory Normal records when the series was registered on 2026-11-25 (Kimi's unfinished run then stood at 4–1 and Claude Opus 5.5's rerun at 3–6).
+Setup A, the same 12 maps, no cross-game memory, with GPT-6 Astra, Gemini 4 Neon, GPT-6.1 Sol, Claude Fable 5.2 and Kimi K3.1 Pro: the five best no-memory Normal records when the series was registered on 2026-11-25 (Kimi's unfinished run then stood at 4–1, and Claude Opus 5.5's rerun had finished at 5–7).
 
 | Model | Wins | Losses | Status |
 |---|---|---|---|
