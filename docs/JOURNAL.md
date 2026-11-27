@@ -19,7 +19,7 @@ The repository holds 707 scored games: 651 against the Normal AI replica and 56 
 - Claude Opus 5.5 went 14–22, a 38.9% win rate.
 - No other model won a third of its scored games.
 
-**Against the Crazy AI**, in setup A on the same 12 maps with the top five models:
+**Against the Crazy AI**, in setup A on the same 12 maps, with GPT-6 Astra, Gemini 4 Neon, GPT-6.1 Sol, Claude Fable 5.2 and Kimi K3.1 Pro, the five best no-memory Normal records when the series was registered on 2026-11-25:
 
 - GPT-6 Astra went 11–1 (91.7%).
 - Gemini 4 Neon went 10–2 (83.3%).
@@ -138,7 +138,7 @@ For a model with 36 Normal and 12 Crazy games, $n_\text{eff} = 60^2 / 84 \approx
 | Claude Sonnet 5.5 | 0–24 | none | 0.0 | 0.0 to 13.8 | 24.00 |
 | Grok 4.7 | 0–7 | none | 0.0 | 0.0 to 35.4 | 7.00 |
 
-Only the top five Normal models played the Crazy series, so the weighting changes only their scores.
+Only GPT-6 Astra, Gemini 4 Neon, GPT-6.1 Sol, Claude Fable 5.2 and Kimi K3.1 Pro played the Crazy series, the five best no-memory Normal records when the series was registered on 2026-11-25, so the weighting changes only their scores.
 `python3 tools/journal_stats.py --check` recomputes this table from the frozen files and checks it against the chart.
 
 ## 3. Method and setups
@@ -208,7 +208,8 @@ The forfeit rate is forfeited turns divided by ended own turns, from `strict_and
 
 ## 6. Crazy AI series details
 
-- The series used setup A: no cross-game memory, the same 12 maps, and the top five models from the Normal series.
+- The series used setup A, no cross-game memory and the same 12 maps, with GPT-6 Astra, Gemini 4 Neon, GPT-6.1 Sol, Claude Fable 5.2 and Kimi K3.1 Pro: the five best no-memory Normal records when the series was registered on 2026-11-25.
+- At registration, Kimi's unfinished own-CLI setup A run stood at 4–1, and Claude Opus 5.5's fixed-adapter rerun stood at 3–6. Opus, fifth on the final Normal chart, did not play the Crazy series.
 - The Crazy replica plays with handicap 4, against the model's handicap 1.
 - Results, intervals and median win rounds are in sections 1 and 2.
 - Kimi K3.1 Pro closed at 0–8 when its seven-day subscription quota reached 100 percent.
